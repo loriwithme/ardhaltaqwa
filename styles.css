@@ -118,22 +118,16 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
 .eyebrow { color: var(--teal); font-weight: 700; font-size: 17px; margin-bottom: 12px; }
 .hero h1 { font-size: 46px; font-weight: 800; margin-bottom: 16px; }
 .hero-sub { font-size: 17.5px; color: #33454E; margin-bottom: 24px; max-width: 560px; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
-.hero-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-.hero-chips span {
-  background: var(--muted-bg); border: 1px solid var(--line);
-  color: var(--teal-dark); font-weight: 600; font-size: 13.5px;
-  padding: 6px 12px; border-radius: 20px;
-}
-.hero-areas { color: var(--muted); font-size: 14.5px; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 0; }
 .hero-photo img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 10px 30px rgba(10,61,57,.18); }
 
-/* ---------- Trust bar ---------- */
+/* ---------- Trust bar (stats) ---------- */
 .trust-bar { background: var(--teal); color: #fff; }
 .trust-inner {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px;
-  padding-top: 14px; padding-bottom: 14px; font-size: 15px; text-align: center;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 24px;
+  padding-top: 16px; padding-bottom: 16px; font-size: 15.5px; text-align: center;
 }
+.trust-inner span { white-space: nowrap; }
 .trust-inner strong { font-weight: 800; }
 
 /* ---------- Intro content card (mentor style, image right) ---------- */
@@ -242,6 +236,17 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
 .emergency-inner p { opacity: .93; font-size: 16px; max-width: 640px; }
 .emergency-inner .btn { margin-left: auto; }
 
+/* ---------- Tables (mentor style) ---------- */
+.tables { padding: 56px 0; background: var(--muted-bg); }
+.tables h3 { font-size: 21px; color: var(--teal-dark); margin: 28px 0 12px; text-align: left; }
+.tables h3:first-of-type { margin-top: 0; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+table.data-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 640px; }
+.data-table th { background: var(--teal); color: #fff; text-align: left; padding: 12px 16px; font-size: 15px; white-space: nowrap; }
+.data-table td { padding: 12px 16px; border-top: 1px solid var(--line); color: #33454E; vertical-align: top; }
+.data-table tr:nth-child(even) td { background: var(--muted-bg); }
+.table-note { color: var(--muted); font-size: 14.5px; margin-top: 12px; }
+
 /* ---------- FAQ ---------- */
 .faq { background: var(--muted-bg); padding: 56px 0; }
 .faq-inner { max-width: 820px; }
@@ -331,6 +336,8 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
   .hero h1 { font-size: 30px; }
   .hero-sub { font-size: 16px; }
   .hero-cta .btn { width: 100%; text-align: center; }
+  .trust-inner { grid-template-columns: repeat(2, 1fr); font-size: 14px; gap: 8px 12px; }
+  .trust-inner span { white-space: normal; }
   .why-grid, .steps, .area-grid, .contact-grid { grid-template-columns: 1fr; }
   .service-list { grid-template-columns: 1fr; }
   .intro-card { padding: 24px 18px; }
