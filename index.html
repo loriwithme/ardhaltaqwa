@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <!--
-  ARDH AL TAQWA TECHNICAL SERVICES — ardhaltaqwa.com
-  Homepage (hub page). Service and area pages are NOT built yet.  SLUG PLAN (use these exact slugs when the pages are built):
+  ARDH AL TAQWA TECHNICAL SERVICES, ardhaltaqwa.com
+  Homepage (hub page). Service pages are built one at a time, /ac-repair-dubai/ is LIVE. The other 5 service pages are NOT built yet, so their links point to homepage anchors (#plumber, #electrician, #carpenter, #painting, #villa-maintenance). SLUG PLAN (use these exact slugs when the pages are built):
     /ac-repair-dubai/
     /plumber-in-dubai/
     /electrician-dubai/
@@ -13,13 +13,13 @@
     /handyman-dubai/
     Area pages: /ac-repair-downtown-dubai/ (pattern: /<service>-<area>-dubai/)
   Short, keyword-based slugs. No "-2", no dates, no messy words.
-  All links on this page point to anchors on this page, tel: or WhatsApp —
+  All links on this page point to anchors on this page, tel:, WhatsApp, or the live /ac-repair-dubai/ page,
   no links to unbuilt pages, no 404s.
-  Header: WHITE like the approved mockup — logo sits directly on the
+  Header: WHITE like the approved mockup, logo sits directly on the
   white header background, no box, no border. Slim teal utility bar above.
-  Structure: mentor (Truckee) section sequence as IDEAS only — our own
+  Structure: mentor (Truckee) section sequence as IDEAS only, our own
   words and design. Homepage is a HUB: compact service tiles, no deep
-  content here — deep content lives on the service pages (next step).
+  content here, deep content lives on the service pages (next step).
 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -90,7 +90,17 @@
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#home" class="active">Home</a>
-      <a href="#services">Services</a>
+      <div class="nav-dropdown">
+        <a href="#services" class="nav-dropbtn" aria-haspopup="true">Services</a>
+        <div class="nav-drop-menu">
+          <a href="/ac-repair-dubai/">AC Repair Dubai</a>
+          <a href="#plumber">Plumber in Dubai</a>
+          <a href="#electrician">Electrician Dubai</a>
+          <a href="#carpenter">Carpenter Dubai</a>
+          <a href="#painting">Painting Services Dubai</a>
+          <a href="#villa-maintenance">Villa Maintenance Dubai</a>
+        </div>
+      </div>
       <a href="#areas">Areas</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
@@ -123,7 +133,7 @@
   </div>
 </section>
 
-<!-- ============ TRUST BAR (specific, full wording — Lakeland style) ============ -->
+<!-- ============ TRUST BAR (specific, full wording, Lakeland style) ============ -->
 <section class="trust-bar" aria-label="Highlights">
   <div class="wrap trust-inner">
     <span><strong>Licensed</strong> &middot; Dubai DET, License No. 1465193</span>
@@ -140,7 +150,7 @@
   </div>
 </div>
 
-<!-- ============ INTRO — text card and photo are SEPARATE ============ -->
+<!-- ============ INTRO, text card and photo are SEPARATE ============ -->
 <section class="intro-split">
   <div class="wrap intro-grid">
     <div class="intro-text-card">
@@ -343,7 +353,7 @@
   </div>
 </section>
 
-<!-- ============ SERVICES — photo + H3 + one short paragraph + plain link ============ -->
+<!-- ============ SERVICES, photo + H3 + one short paragraph + plain link ============ -->
 <section class="services" id="services">
   <div class="wrap">
     <h2>Our Technical Services in Dubai</h2>
@@ -354,7 +364,7 @@
         <div class="service-card-body">
           <h3>AC Repair Dubai</h3>
           <p>In Dubai, an AC runs almost every day of the year. We repair split and ducted units, clean filters and ducts, and fix weak cooling, leaks and breakdowns, with a quote before work starts.</p>
-          <a href="#contact">AC Repair in Dubai &rarr;</a>
+          <a href="/ac-repair-dubai/">AC Repair in Dubai &rarr;</a>
         </div>
       </article>
       <article class="service-card" id="plumber">
