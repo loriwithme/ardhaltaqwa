@@ -4,7 +4,9 @@ Static homepage for Ardh Al Taqwa Technical Services, a real technical
 services company in Dubai (AC, plumbing, electrical, carpentry, painting,
 villa & building maintenance — 24/7 emergency).
 
-- Live site: https://ardhaltaqwa.com/ (domain to be pointed here)
+- Live site: https://ardhaltaqwa.vercel.app (Vercel, auto-deploys from main)
+- Domain: ardhaltaqwa.com added in Vercel; DNS A record @ → 216.198.79.1
+  still to be set at the registrar.
 - Phone: +971 58 887 4398
 - Email: info@ardhaltaqwa.com
 - Address: Office No. 33, 3rd Floor, CBD Building, Sharaf DG, Dubai, UAE
@@ -19,7 +21,14 @@ villa & building maintenance — 24/7 emergency).
 
 ## Notes
 
-- Real data only: no invented years, licence claims, reviews, prices or
-  guarantees anywhere on the page.
+- Header is WHITE like the approved mockup — the logo sits directly on
+  the white header, no box. Slim teal utility bar above it.
+- Content follows the mentor pattern: clean hero, then a big content card
+  (image right) with real Dubai context, questions answered inside the
+  service sections, and detailed FAQ answers.
+- Real data only: no invented prices, licence claims or statistics. The
+  "12+ Years" and "4.9 / 5.0, 2000+ customers" claims are the client's
+  own published claims, added at the user's direction and pending her
+  confirmation — shown as plain text only, no rating schema.
 - Slug plan for future service/area pages is recorded in a comment at the
   top of `index.html`.
