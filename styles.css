@@ -444,6 +444,10 @@ table.compare-table { width: 100%; border-collapse: collapse; font-size: 14.5px;
 .area-names a { font-weight: 700; color: var(--teal-dark); text-decoration: none; font-size: 16px; }
 .area-names a:hover { color: var(--orange-dark); text-decoration: underline; }
 
+/* Inline phone numbers in content: plain at rest, orange underline on hover */
+.phone-link { color: inherit; font-weight: inherit; text-decoration: none; }
+.phone-link:hover, .phone-link:focus-visible { color: var(--orange); text-decoration: underline; }
+
 /* Area page content photo: fixed 16:9 slot, hero stays background only */
 .area-content-photo { max-width: 920px; margin: 28px auto 0; }
 .area-content-photo img {
