@@ -2,40 +2,72 @@
 <html lang="en">
 <head>
 <!--
-  AC REPAIR IN CITY WALK, area page for Ardh Al Taqwa Technical Services.
-  Built like the mentor's area pages: everything on it (licence, trust, services, process, FAQ).
+  TECHNICAL SERVICES COMPANY IN CITY WALK, area page for Ardh Al Taqwa Technical Services.
+  Mentor area-page model: one page per location covering ALL seven services.
+  H1 = homepage tagline with location name. H2 = Our Services. H3 per service,
+  paragraph, then bullets. No internal links in the services section, no images
+  in the services section, no hero or intro photo (strong teal background hero).
+  Slug stays /ac-repair-city-walk/ for now (slug question pending with the user).
   Content source: ~/workspace/ardh-al-taqwa-research/topical-research.md and ac-deep-research.md (real issues only).
   Root-relative paths: this page lives in /ac-repair-city-walk/, so /styles.css, /images/...
-  All 9 area pages exist. Area links use the real page slugs.
 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AC Repair in City Walk | 24/7 Emergency | Ardh Al Taqwa</title>
-<meta name="description" content="AC Repair in City Walk. 24/7 emergency AC repair for City Walk apartments and townhouses, split and ducted systems. Call +971 58 887 4398.">
+<title>Technical Services Company in City Walk | Ardh Al Taqwa</title>
+<meta name="description" content="Technical services in City Walk: water heater, AC, plumbing, electrical, carpentry and painting. 24/7 emergency service. Call +971 58 887 4398.">
 <link rel="canonical" href="https://ardhaltaqwa.com/ac-repair-city-walk/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0E4F4A">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AC Repair in City Walk | 24/7 Emergency | Ardh Al Taqwa">
-<meta property="og:description" content="AC repair in City Walk: split and ducted systems in apartments and townhouses. Filter and coil care, 24/7 emergency. Call +971 58 887 4398.">
+<meta property="og:title" content="Technical Services Company in City Walk | Ardh Al Taqwa">
+<meta property="og:description" content="Water heater, AC, plumbing, electrical, carpentry, painting and maintenance in City Walk. One licensed team, 24/7 emergency. Call +971 58 887 4398.">
 <meta property="og:url" content="https://ardhaltaqwa.com/ac-repair-city-walk/">
 <meta property="og:site_name" content="Ardh Al Taqwa Technical Services">
 <link rel="icon" href="/images/logo.png">
 <link rel="stylesheet" href="/styles.css">
+<style>
+/* Area page hero: strong teal background, no photo (mentor area model) */
+.hero-area {
+  background:
+    radial-gradient(1000px 520px at 88% -10%, rgba(242,109,33,.28), transparent 60%),
+    linear-gradient(120deg, var(--teal-dark), var(--teal));
+  color: #fff;
+  padding: 64px 0 60px;
+}
+.hero-area-copy { max-width: 860px; }
+.hero-area .eyebrow { color: #FFB25E; }
+.hero-area h1 { color: #fff; }
+.hero-area .hero-sub { color: #E3EFED; max-width: 720px; }
+.hero-area .btn-outline { border-color: #fff; color: #fff; background: transparent; }
+.hero-area .btn-outline:hover { background: #fff; color: var(--teal-dark); }
+.hero-area .hero-checks li { color: #fff; }
+.hero-area .hero-checks li::before { color: #FFB25E; }
+/* Area page intro: text card only, no photo */
+.intro-card-wide { max-width: 920px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .hero-area { padding: 40px 0 36px; }
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "AC Repair in City Walk",
-  "serviceType": "Air conditioning repair and maintenance",
-  "description": "AC repair in City Walk: split and ducted systems in apartments and townhouses, with filter and coil care. 24/7 emergency service.",
+  "name": "Technical Services Company in City Walk",
+  "serviceType": "Water heater, AC, plumbing, electrical, carpentry, painting and building maintenance",
+  "description": "Technical services company in City Walk: water heater repair, AC repair and maintenance, plumbing, electrical work, carpentry and woodwork, painting and renovation, villa and building maintenance. 24/7 emergency service.",
   "url": "https://ardhaltaqwa.com/ac-repair-city-walk/",
   "provider": {
     "@type": "LocalBusiness",
     "name": "Ardh Al Taqwa Technical Services",
     "telephone": "+971588874398",
-    "email": "info@ardhaltaqwa.com",
-    "sameAs": ["https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr", "https://www.instagram.com/ardhaltaqwatecservice/"],
+    "email": [
+      "info@ardhaltaqwa.com",
+      "alihaider@ardhaltaqwa.com"
+    ],
+    "sameAs": [
+      "https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr",
+      "https://www.instagram.com/ardhaltaqwatecservice/"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Office No. 33, 3rd Floor, CBD Building, Sharaf DG",
@@ -43,7 +75,99 @@
       "addressCountry": "AE"
     }
   },
-  "areaServed": ["City Walk","Business Bay","Downtown Dubai","Marina","Palm","JBR","JLT","JVC","Creek Harbor"]
+  "areaServed": [
+    "Downtown Dubai",
+    "Business Bay",
+    "City Walk",
+    "Marina",
+    "Palm",
+    "JBR",
+    "JLT",
+    "JVC",
+    "Creek Harbor"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How fast can a technician reach City Walk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Same day. Our office is at Sharaf DG, close to City Walk, and our emergency line is answered 24/7. A technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398 and tell us your home type and the fault, so the visit is planned around it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my breaker keep tripping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A breaker that trips repeatedly is a protection device reporting a real fault, not a faulty breaker. In Dubai homes the most frequent cause is the AC pulling too much current on startup in summer, followed by a water heater element leaking to earth and moisture in sockets. If the wider switch with the test button trips, current is leaking to earth and a whole group of circuits goes off at once. Unplug everything on the circuit, reset once, then plug back one appliance at a time: the one that trips it is the culprit. Never force a breaker on, and if a socket is warm or smells of burning, stop and call an electrician."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my water pressure so low in my City Walk home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually it is inside the home, not the DEWA supply: limescale clogs tap aerators and shower heads, and a failing pressure-reducing valve, pump or tank can starve the whole apartment or townhouse. Peak-hour demand in the morning and evening makes it worse. One test tells you where to look: if only one tap is weak, it is that tap; if every tap is weak, it is the home system. A sudden drop in pressure is a hidden leak until proven otherwise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my AC smell musty in my City Walk home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mould, in most cases: mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is paint peeling off my walls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost always moisture behind the paint: a leaking AC drain or pipe, bathroom steam, or condensation forming on a wall kept cold by the AC. Peeling near an AC unit or window points to condensation, a bathroom ceiling points to steam, and peeling at the base of a wall points to a pipe leak. Repainting without fixing the source brings the problem back, which is why the same wall gets repainted three times. We find and fix the moisture first, then scrape, dry, prime and repaint."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my water heater not heating?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The usual causes are a failed heating element, a faulty thermostat, or limescale coating the element so it overheats and cuts out. Check the isolator switch and breaker first. If the RCD trips the moment the heater switches on, the element is leaking current to earth: stop resetting it and call a technician, because that is an electrical fault, not a plumbing one. We test the element, thermostat and isolator before replacing anything, so a small electrical fault does not turn into a whole new heater."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ardhaltaqwa.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Areas",
+      "item": "https://ardhaltaqwa.vercel.app/#areas"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Technical Services Company in City Walk",
+      "item": "https://ardhaltaqwa.vercel.app/ac-repair-city-walk/"
+    }
+  ]
 }
 </script>
 </head>
@@ -80,6 +204,7 @@
       <div class="nav-dropdown">
         <a href="/#services" class="nav-dropbtn" aria-haspopup="true">Services</a>
         <div class="nav-drop-menu">
+          <a href="/water-heater-repair-dubai/">Water Heater Repair Dubai</a>
           <a href="/ac-repair-dubai/">AC Repair Dubai</a>
           <a href="/plumber-in-dubai/">Plumber in Dubai</a>
           <a href="/#electrician">Electrician Dubai</a>
@@ -110,13 +235,13 @@
 </header>
 
 <main>
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">AC Repair in City Walk</p>
-      <h1>AC Repair in City Walk</h1>
-      <p class="hero-sub">City Walk homes are apartments and townhouses with their own split and ducted systems, not district cooling. Filters clog with dust, coils grow mould in the humidity, and one room can stay warm while the rest cools. When your AC runs but the room will not get cold, or water drips from the indoor unit, call Ardh Al Taqwa. We repair split and ducted systems across City Walk, 24/7, with a quote before work starts.</p>
+<!-- ============ HERO (teal background, no photo) ============ -->
+<section class="hero hero-area">
+  <div class="wrap">
+    <div class="hero-area-copy">
+      <p class="eyebrow">24/7 Emergency Service in City Walk</p>
+      <h1>Technical Services Company in City Walk</h1>
+      <p class="hero-sub">Ardh Al Taqwa covers water heater repair, AC repair, plumbing, electrical work, carpentry, painting and building maintenance in City Walk. One licensed team for every trade in your apartment or townhouse, 24/7 emergency response, and a quote before work starts.</p>
       <div class="hero-cta">
         <a class="btn btn-orange" href="tel:+971588874398">Call +971 58 887 4398</a>
         <a class="btn btn-outline" href="/#contact">Request a Quote</a>
@@ -125,11 +250,8 @@
         <li>Licensed &middot; Dubai DET 1465193</li>
         <li>24/7 emergency, same-day</li>
         <li>Quote before work</li>
-        <li>Split and ducted systems</li>
+        <li>All seven services, one team</li>
       </ul>
-    </div>
-    <div class="hero-photo">
-      <img src="/images/hero-ac.webp" alt="Technician servicing a wall-mounted air conditioner in Dubai" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -144,93 +266,116 @@
   </div>
 </section>
 
-<!-- ============ INTRO, text card and photo are SEPARATE ============ -->
+<!-- ============ INTRO (text card only, no photo) ============ -->
 <section class="intro-split">
-  <div class="wrap intro-grid">
-    <div class="intro-text-card">
-      <h2>AC Repair for City Walk Apartments and Townhouses</h2>
-      <p>City Walk is apartments and townhouses, and its homes cool differently from the tower districts. Each home runs on its own split or ducted system, with an outdoor condenser, and there is no district cooling bill on top of DEWA. The whole system is yours: the filter, the coil, the drain, the outdoor unit and the gas circuit.</p>
-      <p>That changes who fixes what. There is no provider plant and no building chilled-water circuit between you and your AC. In a townhouse, the system belongs to the home, and the lease decides the split: under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home, unless the lease says otherwise, while routine upkeep, like filter cleaning, is usually the tenant&rsquo;s. Check the Ejari maintenance clause first.</p>
-      <p>Our team works on split and ducted systems, finds the cause first, and every job starts with a quote, so you know the cost before work begins.</p>
+  <div class="wrap">
+    <div class="intro-text-card intro-card-wide">
+      <h2>Technical Services for City Walk Apartments and Townhouses</h2>
+      <p>City Walk is apartments and townhouses, and its homes work differently from the tower districts. Each home runs on its own split or ducted AC system, with an outdoor condenser, and there is no district cooling bill on top of DEWA. The systems inside the home, the AC, the water heater, the pipes, the wiring, the doors and the paint, belong to the home.</p>
+      <p>That changes who fixes what, and it runs through every trade. There is no provider plant and no building chilled-water circuit between you and your AC. In a townhouse, the systems belong to the home, and the lease decides the split: under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home, unless the lease says otherwise, while routine upkeep, like filter cleaning, is usually the tenant&rsquo;s. Check the Ejari maintenance clause first.</p>
+      <p>Our team works across all seven services in City Walk apartments and townhouses, finds the cause first, and every job starts with a quote, so you know the cost before work begins.</p>
       <ul class="intro-checks">
-        <li>Split and ducted systems</li>
+        <li>All seven services, one team</li>
         <li>24/7 emergency, same-day</li>
         <li>Licensed, Dubai DET 1465193</li>
         <li>Quote before work</li>
       </ul>
       <a class="btn btn-orange" href="/#contact">Book Your Visit</a>
     </div>
-    <div class="intro-photo">
-      <img src="/images/ac.webp" alt="Technician repairing a split air conditioner" loading="lazy">
-    </div>
   </div>
 </section>
 
-<!-- ============ AC REPAIR SERVICES IN CITY WALK (the 5 given sub-services) ============ -->
+<!-- ============ OUR SERVICES IN CITY WALK (mentor model: H3 + paragraph + bullets, no links, no images) ============ -->
 <section class="sub-services" id="services">
   <div class="wrap">
-    <h2>AC Repair Services in City Walk</h2>
-    <p class="section-intro">Five services cover every AC job in a City Walk apartment or townhouse, from a midnight breakdown to a thermostat that will not hold its temperature.</p>
-    <div class="sub-grid">
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Emergency AC Repairs</a></h3>
-        <p>An AC that stops in July is an emergency, not a job for next week. Our emergency line is answered 24/7, and a technician comes the same day to City Walk apartments and townhouses for breakdowns, leaks and power faults.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Ducted AC Cleaning and Repair</a></h3>
-        <p>Dust builds up in filters and ducts, mould grows on wet coils, and a blocked drain stains ceilings. In townhouses, long duct runs collect dust and leak at joints, so one room can stay warm while the rest cools. We clean and repair ducted systems in City Walk townhouses and apartments.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Compressor Repairs and Replacement</a></h3>
-        <p>City Walk homes run split or ducted units with their own compressor. When it hums without starting, or trips the breaker on startup, we test before we replace, and only replace a compressor that has truly failed.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Thermostat Fitting and Repairs</a></h3>
-        <p>A faulty thermostat makes the unit run too cold, too warm, or not at all. We fit and repair thermostats, so the temperature you set is the temperature you get.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Fan Motor and Capacitor Replacement</a></h3>
-        <p>The indoor fan moves the air in your home. When it hums and never spins, or the airflow is weak, the capacitor or fan motor is the usual suspect. We replace both.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ OUR SERVICES IN CITY WALK (all six services in this area) ============ -->
-<section class="sub-services">
-  <div class="wrap">
     <h2>Our Services in City Walk</h2>
-    <p class="section-intro">We provide all six of our services in City Walk:</p>
+    <p class="section-intro">We provide all seven of our services in City Walk. One call covers every trade in your home, with a quote before work starts.</p>
     <div class="sub-grid">
       <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">AC Repair Dubai</a></h3>
-        <p>Split and ducted repairs for apartments and townhouses, with same-day visits for breakdowns and leaks.</p>
+        <h3>Water Heater</h3>
+        <p>Water heater work in City Walk covers apartments and townhouses where no hot water, a leaking tank, or a breaker that trips when the heater switches on stops the morning. Limescale from Dubai water wears the heating element and thermostat, and an element leaking to earth can trip the RCD. We test the element, thermostat and isolator before replacing anything, and fit 50L and 80L units.</p>
+        <ul>
+          <li>Water Heater Replacement</li>
+          <li>Water Heater Repair</li>
+          <li>Water Heater Installation 50L/80L</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/plumber-in-dubai/">Plumber in Dubai</a></h3>
-        <p>Leak finding, drain clearing and pipe repairs for apartments and townhouses.</p>
+        <h3>AC Repair &amp; Maintenance</h3>
+        <p>AC repair in City Walk means split and ducted systems with their own outdoor condensers, not district cooling. Filters clog with dust, coils grow mould in the humidity, and in townhouses long duct runs can leave one room warm while the rest cools. We find the cause first, whether it is a dirty coil, a failing capacitor or a refrigerant leak, and low gas always means the leak is fixed before any refill.</p>
+        <ul>
+          <li>Emergency AC repairs</li>
+          <li>Ducted AC cleaning and repair</li>
+          <li>Compressor repairs and replacement</li>
+          <li>Thermostat fitting</li>
+          <li>Fan motor and capacitor replacement</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#electrician">Electrician Dubai</a></h3>
-        <p>Light fitting, switches, breakers and fan fitting for apartments and townhouses.</p>
+        <h3>Plumbing</h3>
+        <p>Plumbing in City Walk covers apartments and townhouses where low pressure can come from a clogged tap aerator, a failing pressure-reducing valve, or a pump or tank fault. We find leaks, clear drains blocked by grease and hair, and repair the limescale damage Dubai water leaves on taps, shower heads and water heaters. One test helps: if only one tap is weak, it is that tap; if every tap is weak, it is the home system.</p>
+        <ul>
+          <li>Leak finding and repair</li>
+          <li>Drain clearing</li>
+          <li>Pipe repairs and replacement</li>
+          <li>New pipe installation</li>
+          <li>Kitchen and bathroom plumbing</li>
+          <li>Water heater fitting</li>
+          <li>Toilet and sink fitting</li>
+          <li>Emergency plumbing</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#carpenter">Carpenter Dubai</a></h3>
-        <p>Door, cabinet and wardrobe repairs for apartments and townhouses, fitted and finished in place.</p>
+        <h3>Electrical Work</h3>
+        <p>Electrical work in City Walk starts with the fault, not the part: a breaker that keeps tripping is a protection device reporting a real problem, such as AC startup load in summer, a water heater element leaking to earth, or moisture in a socket. We find which circuit and which appliance is responsible before replacing anything. Electrical work in Dubai must follow DEWA regulations, and our Dubai DET licence is there to be checked.</p>
+        <ul>
+          <li>Light fitting (LEDs, chandeliers, spotlights)</li>
+          <li>Switch and socket fitting</li>
+          <li>Breaker and fuse work</li>
+          <li>Exhaust and ceiling fan fitting</li>
+          <li>Electrical inspection and maintenance</li>
+          <li>Emergency electrical</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#painting">Painting Services Dubai</a></h3>
-        <p>Indoor wall and ceiling painting for apartments and townhouses, with the moisture source fixed before any paint goes on.</p>
+        <h3>Carpentry &amp; Woodwork</h3>
+        <p>Carpentry in City Walk is mostly apartment and townhouse doors, cabinets and wardrobes. Doors swell and stick when bathroom steam and humid air get into unsealed wood, while the AC keeps the indoor side cold. We adjust hinges, plane only the binding edge and seal it so the door does not swell back next season, and kitchen cabinets and wardrobes are fitted and repaired in place.</p>
+        <ul>
+          <li>Door and window repairs</li>
+          <li>Kitchen cabinet fitting</li>
+          <li>Wood polishing and refinishing</li>
+          <li>Wardrobe and closet fitting</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#villa-maintenance">Villa Maintenance Dubai</a></h3>
-        <p>Whole-property maintenance for apartments and townhouses, one team for every trade.</p>
+        <h3>Painting &amp; Renovation</h3>
+        <p>Painting in City Walk starts with the moisture, because peeling paint in an apartment or townhouse is almost always a leaking AC drain, condensation on a cold wall, or bathroom steam. We fix the moisture source first, then prepare, prime and repaint, so the same wall does not peel again. Full apartment and townhouse renovation is covered by the same team.</p>
+        <ul>
+          <li>Indoor wall painting</li>
+          <li>Ceiling painting and repairs</li>
+          <li>Textured painting</li>
+          <li>Villa and house renovation</li>
+          <li>Apartment renovation</li>
+          <li>Waterproofing and crack repair</li>
+        </ul>
+      </article>
+      <article class="sub-card">
+        <h3>Villa &amp; Building Maintenance</h3>
+        <p>Villa and building maintenance in City Walk means one team for the whole property: AC, plumbing, electrical, painting and carpentry under one call. We cover apartment and townhouse maintenance 24/7, for owners, landlords and tenants, including move-in and move-out work. Villas and buildings in nearby areas get the same cover.</p>
+        <ul>
+          <li>AC maintenance</li>
+          <li>Electrical maintenance</li>
+          <li>Plumbing and leak repair</li>
+          <li>Painting and renovation</li>
+          <li>Carpentry</li>
+          <li>Apartment maintenance, 24/7</li>
+        </ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ LICENCE AND TRUST (the mentor's "everything" on an area page) ============ -->
+<!-- ============ LICENCE AND TRUST ============ -->
 <section class="licence">
   <div class="wrap licence-inner">
     <h2>Licensed by Dubai DET, License No. 1465193</h2>
@@ -260,16 +405,16 @@
     <div class="qa-list">
       <div class="qa-block">
         <h3>Why is my AC not cooling in my City Walk home?</h3>
-        <p>Your AC runs, you can hear it, but you are still sweating. The usual causes are clogged filters or a dirty coil, low refrigerant, which means a leak, not gas running out, or a failing capacitor with the compressor not engaging. Dubai dust chokes filters and coils, and the 45&deg;C heat outside makes every fault worse. In a townhouse, one room staying warm while the rest cools often means long duct runs loaded with dust, or dampers left unbalanced after handover.</p>
+        <p>The usual causes are clogged filters or a dirty coil, low refrigerant from a leak, or a failing capacitor with the compressor not engaging. Your AC runs, you can hear it, but you are still sweating. Dubai dust chokes filters and coils, and the 45&deg;C heat outside makes every fault worse. In a townhouse, one room staying warm while the rest cools often means long duct runs loaded with dust, or dampers left unbalanced after handover.</p>
         <p>Judge the cooling in the evening, not at 3 pm in August, when every unit in Dubai struggles. If the room is still warm in the evening with a clean filter, a visit finds the cause.</p>
       </div>
       <div class="qa-block">
         <h3>Does my City Walk home use chilled water or split AC?</h3>
-        <p>City Walk apartments and townhouses run on their own split and ducted systems, each with an outdoor condenser, not district cooling. You can tell by two signs: there is an outdoor condenser on the balcony, roof or garden, and there is no separate cooling bill on top of DEWA. Your AC runs on your DEWA electricity. Our team works on split and ducted systems.</p>
+        <p>Split AC, in most City Walk homes: apartments and townhouses run on their own split and ducted systems, each with an outdoor condenser, not district cooling. You can tell by two signs: there is an outdoor condenser on the balcony, roof or garden, and there is no separate cooling bill on top of DEWA. Your AC runs on your DEWA electricity. Our team works on split and ducted systems.</p>
       </div>
       <div class="qa-block">
         <h3>Who pays for AC repair in a City Walk home, landlord or tenant?</h3>
-        <p>Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home, unless the lease says otherwise. Routine upkeep, like filter cleaning, is usually the tenant&rsquo;s. Plant failure, like a seized compressor, a failed control board or a refrigerant leak from a cracked part, is usually the landlord&rsquo;s. Check the Ejari maintenance clause first. The &ldquo;500-dirham rule&rdquo; is not in the law, it only applies if the contract says so.</p>
+        <p>Usually the landlord, unless the lease says otherwise. Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home. Routine upkeep, like filter cleaning, is usually the tenant&rsquo;s. Plant failure, like a seized compressor, a failed control board or a refrigerant leak from a cracked part, is usually the landlord&rsquo;s. Check the Ejari maintenance clause first. The &ldquo;500-dirham rule&rdquo; is not in the law, it only applies if the contract says so.</p>
       </div>
       <div class="qa-block">
         <h3>Why does my AC leak water inside?</h3>
@@ -310,11 +455,6 @@
           </tbody>
         </table>
       </div>
-
-      <div class="qa-block" style="margin-top: 30px;">
-        <h3>How fast can a technician reach City Walk?</h3>
-        <p>Our office is at Sharaf DG, close to City Walk, and our emergency line is answered 24/7. A technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398 and tell us your home type and the fault, so the visit is planned around it.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -322,8 +462,8 @@
 <!-- ============ NEARBY AREAS ============ -->
 <section class="page-areas">
   <div class="wrap">
-    <h2>AC Repair in Nearby Dubai Areas</h2>
-    <p class="section-intro">Our AC team also covers these nearby Dubai areas.</p>
+    <h2>Technical Services in Nearby Dubai Areas</h2>
+    <p class="section-intro">We provide the same seven services in these nearby Dubai areas.</p>
     <ul class="area-names">
       <li><a href="/ac-repair-downtown-dubai/">Downtown Dubai</a></li>
       <li><a href="/ac-repair-business-bay/">Business Bay</a></li>
@@ -341,31 +481,31 @@
 <section class="faq">
   <div class="wrap faq-inner">
     <h2>Frequently Asked Questions</h2>
-    <p class="section-intro">AC questions City Walk residents ask, answered in full.</p>
+    <p class="section-intro">Questions City Walk residents ask, answered in full.</p>
     <div class="faq-list">
     <details>
-      <summary>Why is my AC making a loud noise in my City Walk home?</summary>
-      <p>Each sound points to a different fault. Rattling usually means a loose panel, a loose screw, or debris in the fan. Buzzing or humming with no cooling usually means a failing capacitor. A high-pitched squeal means a worn fan motor bearing. Grinding means a bearing has already failed, and the motor can seize at any time. A steady hiss can mean a refrigerant leak. A loud bang or repeated thudding from the outdoor unit needs a visit too. Switch the unit off if it grinds, bangs or hums without cooling, and book a visit. A fan motor costs far less than a compressor, so a noise caught early is a cheap fix.</p>
+      <summary>How fast can a technician reach City Walk?</summary>
+      <p>Same day. Our office is at Sharaf DG, close to City Walk, and our emergency line is answered 24/7. A technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398 and tell us your home type and the fault, so the visit is planned around it.</p>
     </details>
     <details>
-      <summary>How often should I service my AC in City Walk?</summary>
-      <p>Filters need cleaning every 2 to 3 months in Dubai dust, and a full service once a year before summer. Ducts in townhouses need cleaning every 12 to 18 months, and in apartments every 18 to 24 months. Service before summer starts, and again after it, so a small fault does not become a July breakdown.</p>
+      <summary>Why does my breaker keep tripping?</summary>
+      <p>A breaker that trips repeatedly is a protection device reporting a real fault, not a faulty breaker. In Dubai homes the most frequent cause is the AC pulling too much current on startup in summer, followed by a water heater element leaking to earth and moisture in sockets. If the wider switch with the test button trips, current is leaking to earth and a whole group of circuits goes off at once. Unplug everything on the circuit, reset once, then plug back one appliance at a time: the one that trips it is the culprit. Never force a breaker on, and if a socket is warm or smells of burning, stop and call an electrician.</p>
+    </details>
+    <details>
+      <summary>Why is my water pressure so low in my City Walk home?</summary>
+      <p>Usually it is inside the home, not the DEWA supply: limescale clogs tap aerators and shower heads, and a failing pressure-reducing valve, pump or tank can starve the whole apartment or townhouse. Peak-hour demand in the morning and evening makes it worse. One test tells you where to look: if only one tap is weak, it is that tap; if every tap is weak, it is the home system. A sudden drop in pressure is a hidden leak until proven otherwise.</p>
     </details>
     <details>
       <summary>Why does my AC smell musty in my City Walk home?</summary>
-      <p>Mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean.</p>
+      <p>Mould, in most cases: mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean.</p>
     </details>
     <details>
-      <summary>Why is my DEWA bill so high in summer?</summary>
-      <p>Air conditioning is 60 to 70% of a typical Dubai home&rsquo;s summer electricity use, and DEWA charges more per unit the more you use, so the same AC costs more per hour in August than in February. City Walk homes run their own split and ducted systems on DEWA electricity, with no separate district cooling bill. Set the thermostat to 24&deg;C, not 18&deg;C, and service the unit regularly. That is the single most repeated saving advice in Dubai.</p>
+      <summary>Why is paint peeling off my walls?</summary>
+      <p>Almost always moisture behind the paint: a leaking AC drain or pipe, bathroom steam, or condensation forming on a wall kept cold by the AC. Peeling near an AC unit or window points to condensation, a bathroom ceiling points to steam, and peeling at the base of a wall points to a pipe leak. Repainting without fixing the source brings the problem back, which is why the same wall gets repainted three times. We find and fix the moisture first, then scrape, dry, prime and repaint.</p>
     </details>
     <details>
-      <summary>What should I check before calling an AC technician in City Walk?</summary>
-      <p>Five quick checks, from the Dubai AC Survival Guide. Check the circuit breaker, and reset it once only. Check the thermostat batteries, and that it is set to cool. Check the air filter, the number one cause of bad performance. Check the outdoor unit is not smothered. And check that all vents are open and not blocked.</p>
-    </details>
-    <details>
-      <summary>Does my City Walk AC need a gas refill?</summary>
-      <p>Only if it has a leak. Split and ducted units run on refrigerant, and low gas always means a leak, so the leak has to be found and fixed first, and a refill on its own will not last. If your AC cools well, it does not need gas.</p>
+      <summary>Why is my water heater not heating?</summary>
+      <p>The usual causes are a failed heating element, a faulty thermostat, or limescale coating the element so it overheats and cuts out. Check the isolator switch and breaker first. If the RCD trips the moment the heater switches on, the element is leaking current to earth: stop resetting it and call a technician, because that is an electrical fault, not a plumbing one. We test the element, thermostat and isolator before replacing anything, so a small electrical fault does not turn into a whole new heater.</p>
     </details>
     </div>
   </div>
@@ -374,8 +514,8 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="final-cta">
   <div class="wrap">
-    <h2>Need an AC Technician in City Walk Today?</h2>
-    <p>One call covers AC repair and maintenance in City Walk, split and ducted systems, with a quote before work starts and 24/7 emergency response.</p>
+    <h2>Need a Technician in City Walk Today?</h2>
+    <p>One call covers water heater repair, AC repair, plumbing, electrical, carpentry, painting and maintenance in City Walk, with a quote before work starts and 24/7 emergency response.</p>
     <a class="btn-white-pill" href="tel:+971588874398">Call +971 58 887 4398</a>
     <p class="final-cta-note">Licensed &middot; Dubai DET, License No. 1465193. Quote before work starts.</p>
   </div>
@@ -387,7 +527,7 @@
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <span class="footer-logo-box"><img class="footer-logo" src="/images/logo.webp" alt="Ardh Al Taqwa Technical Services" width="766" height="250"></span>
-      <p>Technical services Dubai: AC, plumbing, electrical, carpentry, painting, villa and apartment maintenance, 24/7.</p>
+      <p>Technical services Dubai: water heater, AC, plumbing, electrical, carpentry, painting, villa and apartment maintenance, 24/7.</p>
       <p>Licensed &middot; Dubai DET, License No. 1465193</p>
       <p>Office No. 33, 3rd Floor, CBD Building, Sharaf DG, Dubai, United Arab Emirates</p>
       <p><a href="tel:+971588874398">+971 58 887 4398</a> &bull; <a href="mailto:info@ardhaltaqwa.com">info@ardhaltaqwa.com</a> &bull; <a href="mailto:alihaider@ardhaltaqwa.com">alihaider@ardhaltaqwa.com</a></p>
@@ -401,6 +541,7 @@
     <div class="footer-col">
       <h3>Services</h3>
       <ul>
+        <li><a href="/water-heater-repair-dubai/">Water Heater Repair Dubai</a></li>
         <li><a href="/ac-repair-dubai/">AC Repair Dubai</a></li>
         <li><a href="/plumber-in-dubai/">Plumber in Dubai</a></li>
         <li><a href="/#electrician">Electrician Dubai</a></li>
@@ -414,7 +555,7 @@
       <ul>
         <li><a href="/ac-repair-downtown-dubai/">Downtown</a></li>
         <li><a href="/ac-repair-business-bay/">Business Bay</a></li>
-        <li><a href="/ac-repair-city-walk/">City Walk</a></li>
+        <li><a href="/ac-repair-city-walk/" class="active">City Walk</a></li>
         <li><a href="/ac-repair-dubai-marina/">Marina</a></li>
         <li><a href="/ac-repair-palm-jumeirah/">Palm</a></li>
         <li><a href="/ac-repair-jbr/">JBR</a></li>

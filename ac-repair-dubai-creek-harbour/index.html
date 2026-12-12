@@ -2,40 +2,72 @@
 <html lang="en">
 <head>
 <!--
-  AC REPAIR IN DUBAI CREEK HARBOUR, area page for Ardh Al Taqwa Technical Services.
-  Built like the mentor's area pages: everything on it (licence, trust, services, process, FAQ).
+  TECHNICAL SERVICES COMPANY IN DUBAI CREEK HARBOUR, area page for Ardh Al Taqwa Technical Services.
+  Mentor area-page model: one page per location covering ALL seven services.
+  H1 = homepage tagline with location name. H2 = Our Services. H3 per service,
+  paragraph, then bullets. No internal links in the services section, no images
+  in the services section, no hero or intro photo (strong teal background hero).
+  Slug stays /ac-repair-dubai-creek-harbour/ for now (slug question pending with the user).
   Content source: ~/workspace/ardh-al-taqwa-research/topical-research.md and ac-deep-research.md (real issues only).
   Root-relative paths: this page lives in /ac-repair-dubai-creek-harbour/, so /styles.css, /images/...
-  All 9 area pages exist. Area links point to their real pages.
 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AC Repair in Dubai Creek Harbour | 24/7 Emergency | Ardh Al Taqwa</title>
-<meta name="description" content="AC Repair in Dubai Creek Harbour. 24/7 emergency AC repair for apartments and villas with split and ducted systems. Call +971 58 887 4398.">
+<title>Technical Services Company in Dubai Creek Harbour | Ardh Al Taqwa</title>
+<meta name="description" content="Technical services in Dubai Creek Harbour: water heater, AC, plumbing, electrical, carpentry and painting. 24/7 emergency. Call +971 58 887 4398.">
 <link rel="canonical" href="https://ardhaltaqwa.com/ac-repair-dubai-creek-harbour/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0E4F4A">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AC Repair in Dubai Creek Harbour | 24/7 Emergency | Ardh Al Taqwa">
-<meta property="og:description" content="AC repair in Dubai Creek Harbour: split and ducted systems in apartments and villas. 24/7 emergency. Call +971 58 887 4398.">
+<meta property="og:title" content="Technical Services Company in Dubai Creek Harbour | Ardh Al Taqwa">
+<meta property="og:description" content="Water heater, AC, plumbing, electrical, carpentry, painting and maintenance in Dubai Creek Harbour. One licensed team, 24/7. Call +971 58 887 4398.">
 <meta property="og:url" content="https://ardhaltaqwa.com/ac-repair-dubai-creek-harbour/">
 <meta property="og:site_name" content="Ardh Al Taqwa Technical Services">
 <link rel="icon" href="/images/logo.png">
 <link rel="stylesheet" href="/styles.css">
+<style>
+/* Area page hero: strong teal background, no photo (mentor area model) */
+.hero-area {
+  background:
+    radial-gradient(1000px 520px at 88% -10%, rgba(242,109,33,.28), transparent 60%),
+    linear-gradient(120deg, var(--teal-dark), var(--teal));
+  color: #fff;
+  padding: 64px 0 60px;
+}
+.hero-area-copy { max-width: 860px; }
+.hero-area .eyebrow { color: #FFB25E; }
+.hero-area h1 { color: #fff; }
+.hero-area .hero-sub { color: #E3EFED; max-width: 720px; }
+.hero-area .btn-outline { border-color: #fff; color: #fff; background: transparent; }
+.hero-area .btn-outline:hover { background: #fff; color: var(--teal-dark); }
+.hero-area .hero-checks li { color: #fff; }
+.hero-area .hero-checks li::before { color: #FFB25E; }
+/* Area page intro: text card only, no photo */
+.intro-card-wide { max-width: 920px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .hero-area { padding: 40px 0 36px; }
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "AC Repair in Dubai Creek Harbour",
-  "serviceType": "Air conditioning repair and maintenance",
-  "description": "AC repair in Dubai Creek Harbour: split and ducted air conditioning systems in apartments and villas. 24/7 emergency service.",
+  "name": "Technical Services Company in Dubai Creek Harbour",
+  "serviceType": "Water heater, AC, plumbing, electrical, carpentry, painting and building maintenance",
+  "description": "Technical services company in Dubai Creek Harbour: water heater repair, AC repair and maintenance, plumbing, electrical work, carpentry and woodwork, painting and renovation, villa and building maintenance. 24/7 emergency service.",
   "url": "https://ardhaltaqwa.com/ac-repair-dubai-creek-harbour/",
   "provider": {
     "@type": "LocalBusiness",
     "name": "Ardh Al Taqwa Technical Services",
     "telephone": "+971588874398",
-    "email": "info@ardhaltaqwa.com",
-    "sameAs": ["https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr", "https://www.instagram.com/ardhaltaqwatecservice/"],
+    "email": [
+      "info@ardhaltaqwa.com",
+      "alihaider@ardhaltaqwa.com"
+    ],
+    "sameAs": [
+      "https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr",
+      "https://www.instagram.com/ardhaltaqwatecservice/"
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Office No. 33, 3rd Floor, CBD Building, Sharaf DG",
@@ -43,7 +75,99 @@
       "addressCountry": "AE"
     }
   },
-  "areaServed": ["Dubai Creek Harbour","Downtown Dubai","Business Bay","City Walk","Marina","Palm","JBR","JLT","JVC"]
+  "areaServed": [
+    "Downtown Dubai",
+    "Business Bay",
+    "City Walk",
+    "Marina",
+    "Palm",
+    "JBR",
+    "JLT",
+    "JVC",
+    "Creek Harbor"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How fast can a technician reach Dubai Creek Harbour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A technician comes the same day, and our emergency line is answered 24/7. Our office is at Sharaf DG, and the same visit can cover water heater, AC, plumbing, electrical, carpentry, painting and maintenance jobs. Call +971 58 887 4398 and tell us your building or villa and the fault, so the visit is planned around it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my breaker keep tripping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A breaker that trips repeatedly is a protection device reporting a real fault, so never force it back on. In Dubai homes the most frequent cause is the AC pulling too much current on startup in summer, followed by a water heater element leaking to earth and moisture in sockets. If the wider switch with the test button trips, current is leaking to earth and a whole group of circuits goes off at once. Unplug everything on the circuit, reset once, then plug back one appliance at a time: the one that trips it is the culprit. If a socket is warm or smells of burning, stop and call an electrician."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my water heater not heating?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hot water usually comes down to a failed heating element, a faulty thermostat, or limescale building up on the element from Dubai water. First check the isolator switch and the breaker, because a heater that trips the wider test-button switch is leaking current to earth and must stay off until it is checked. If the water is warm rather than hot, the thermostat or a scaled element is the usual cause. We test the element and thermostat before recommending replacement, and fit 50L and 80L units when the tank itself has failed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my water pressure so low?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Low pressure is usually an apartment, villa or building fault, not a DEWA fault. Inside the home, limescale clogs tap aerators and shower heads, and a failing pressure-reducing valve can starve the whole flat. In a villa, check the booster pump and roof tank first. One test tells you where to look: if only one tap is weak, it is that tap; if every tap is weak, it is the home or the building. A sudden drop in pressure is a hidden leak until proven otherwise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is paint peeling off my walls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost always moisture behind the paint: a leaking AC drain or pipe, bathroom steam, or condensation forming on a wall kept cold by the AC. Peeling near an AC unit or window points to condensation, a bathroom ceiling points to steam, and peeling at the base of a wall points to a pipe leak. Repainting without fixing the source brings the problem back, which is why the same wall gets repainted three times. We find and fix the moisture first, then scrape, dry, prime and repaint."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my AC smell musty when it starts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean, and that clean belongs in the annual service before summer."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ardhaltaqwa.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Areas",
+      "item": "https://ardhaltaqwa.vercel.app/#areas"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Technical Services Company in Dubai Creek Harbour",
+      "item": "https://ardhaltaqwa.vercel.app/ac-repair-dubai-creek-harbour/"
+    }
+  ]
 }
 </script>
 </head>
@@ -80,6 +204,7 @@
       <div class="nav-dropdown">
         <a href="/#services" class="nav-dropbtn" aria-haspopup="true">Services</a>
         <div class="nav-drop-menu">
+          <a href="/water-heater-repair-dubai/">Water Heater Repair Dubai</a>
           <a href="/ac-repair-dubai/">AC Repair Dubai</a>
           <a href="/plumber-in-dubai/">Plumber in Dubai</a>
           <a href="/#electrician">Electrician Dubai</a>
@@ -110,13 +235,13 @@
 </header>
 
 <main>
-<!-- ============ HERO ============ -->
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">AC Repair in Dubai Creek Harbour</p>
-      <h1>AC Repair in Dubai Creek Harbour</h1>
-      <p class="hero-sub">Dubai Creek Harbour is a newer community of apartments and villas, cooled by split and ducted systems. Dust settles in filters and coils, drains clog, and a neglected system works harder and costs more on DEWA. Call Ardh Al Taqwa for AC repair and maintenance across Dubai Creek Harbour, 24/7, with a quote before work starts.</p>
+<!-- ============ HERO (teal background, no photo) ============ -->
+<section class="hero hero-area">
+  <div class="wrap">
+    <div class="hero-area-copy">
+      <p class="eyebrow">24/7 Emergency Service in Dubai Creek Harbour</p>
+      <h1>Technical Services Company in Dubai Creek Harbour</h1>
+      <p class="hero-sub">Ardh Al Taqwa covers water heater repair, AC repair, plumbing, electrical work, carpentry, painting and villa and building maintenance in Dubai Creek Harbour. One licensed team for every trade in your apartment or villa, 24/7 emergency response, and a quote before work starts.</p>
       <div class="hero-cta">
         <a class="btn btn-orange" href="tel:+971588874398">Call +971 58 887 4398</a>
         <a class="btn btn-outline" href="/#contact">Request a Quote</a>
@@ -125,11 +250,8 @@
         <li>Licensed &middot; Dubai DET 1465193</li>
         <li>24/7 emergency, same-day</li>
         <li>Quote before work</li>
-        <li>Split and ducted systems</li>
+        <li>All seven services, one team</li>
       </ul>
-    </div>
-    <div class="hero-photo">
-      <img src="/images/hero-ac.webp" alt="Technician servicing a wall-mounted air conditioner in Dubai" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -144,97 +266,120 @@
   </div>
 </section>
 
-<!-- ============ INTRO, text card and photo are SEPARATE ============ -->
+<!-- ============ INTRO (text card only, no photo) ============ -->
 <section class="intro-split">
-  <div class="wrap intro-grid">
-    <div class="intro-text-card">
-      <h2>AC Repair for Dubai Creek Harbour Apartments and Villas</h2>
+  <div class="wrap">
+    <div class="intro-text-card intro-card-wide">
+      <h2>Technical Services for Dubai Creek Harbour Apartments and Villas</h2>
       <p>Dubai Creek Harbour is a newer community of apartments and villas, and both cool with split and ducted systems: an indoor unit in each room, or a concealed ducted unit, with its own outdoor condenser. There is no shared chilled-water plant to wait on, so when your AC stops cooling, the fault is inside your own system.</p>
-      <p>That decides who fixes what. In an apartment, the split or ducted system inside your home is yours, and the building looks after the common areas. In a villa, the whole system is yours: the outdoor condensers, the ducts, the thermostats. Either way, the technician works on your system directly, with no building chilled-water supply in between.</p>
-      <p>Our team works on split and ducted systems, finds the cause first, and every job starts with a quote, so you know the cost before work begins.</p>
+      <p>That decides who fixes what, and it runs through every trade. In an apartment, the AC, water heater, pipes, wiring, doors and paint inside your home are yours, and the building looks after the common areas. In a villa, the whole property is yours, from the outdoor condensers and ducts to the roof tank and booster pump. Newer homes still meet the same Dubai faults: dust in filters and coils, limescale in heaters and taps, blocked drains, and paint that peels where moisture gets behind it.</p>
+      <p>Our team works across all seven services in Dubai Creek Harbour, finds the cause first, and every job starts with a quote, so you know the cost before work begins.</p>
       <ul class="intro-checks">
-        <li>Split and ducted AC systems</li>
+        <li>All seven services, one team</li>
         <li>24/7 emergency, same-day</li>
         <li>Licensed, Dubai DET 1465193</li>
         <li>Quote before work</li>
       </ul>
       <a class="btn btn-orange" href="/#contact">Book Your Visit</a>
     </div>
-    <div class="intro-photo">
-      <img src="/images/ac.webp" alt="Technician repairing a split air conditioner" loading="lazy">
-    </div>
   </div>
 </section>
 
-<!-- ============ AC REPAIR SERVICES IN DUBAI CREEK HARBOUR (the 5 given sub-services) ============ -->
+<!-- ============ OUR SERVICES IN DUBAI CREEK HARBOUR (mentor model: H3 + paragraph + bullets, no links, no images) ============ -->
 <section class="sub-services" id="services">
   <div class="wrap">
-    <h2>AC Repair Services in Dubai Creek Harbour</h2>
-    <p class="section-intro">Five services cover every AC job in Dubai Creek Harbour, from a midnight breakdown to a thermostat that will not hold its temperature.</p>
-    <div class="sub-grid">
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Emergency AC Repairs</a></h3>
-        <p>An AC that stops in July is an emergency, not a job for next week. Our emergency line is answered 24/7, and a technician comes the same day to Dubai Creek Harbour apartments and villas for breakdowns, leaks and power faults.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Ducted AC Cleaning and Repair</a></h3>
-        <p>Dust builds up in filters and ducts, mould grows on wet coils, and a blocked drain tray stains ceilings. We clean and repair ducted and split systems in Dubai Creek Harbour apartments and villas.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Compressor Repairs and Replacement</a></h3>
-        <p>Every split and ducted unit in Dubai Creek Harbour has its own compressor. When it hums without starting, or trips the breaker on startup, we test before we replace, and only replace a compressor that has truly failed.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Thermostat Fitting and Repairs</a></h3>
-        <p>A faulty thermostat makes the AC run too cold, too warm, or not at all. We fit and repair thermostats, so the temperature you set is the temperature you get.</p>
-      </article>
-      <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">Fan Motor and Capacitor Replacement</a></h3>
-        <p>The indoor fan moves the air in your home. When it hums and never spins, or the airflow is weak, the capacitor or fan motor is the usual suspect. We replace both.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ OUR SERVICES IN DUBAI CREEK HARBOUR (all six services in this area) ============ -->
-<section class="sub-services">
-  <div class="wrap">
     <h2>Our Services in Dubai Creek Harbour</h2>
-    <p class="section-intro">We provide all six of our services in Dubai Creek Harbour:</p>
+    <p class="section-intro">We provide all seven of our services in Dubai Creek Harbour. One call covers every trade in your apartment or villa, with a quote before work starts.</p>
     <div class="sub-grid">
       <article class="sub-card">
-        <h3><a href="/ac-repair-dubai/">AC Repair Dubai</a></h3>
-        <p>Split and ducted repairs for apartments and villas, with same-day visits for breakdowns and leaks.</p>
+        <h3>Water Heater</h3>
+        <p>Water heater repair in Dubai Creek Harbour starts with the cause, not a replacement. No hot water usually means a failed heating element, a faulty thermostat or limescale from Dubai water, and a breaker that trips when the heater switches on points to an element leaking to earth. We repair first where repair makes sense, and replace and install 50L and 80L units in apartments and villas when the tank itself has failed.</p>
+        <ul>
+          <li>Water Heater Replacement</li>
+          <li>Water Heater Repair</li>
+          <li>Water Heater Installation 50L/80L</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/plumber-in-dubai/">Plumber in Dubai</a></h3>
-        <p>Leak finding, drain clearing and pipe repairs for apartments and villas.</p>
+        <h3>AC Repair &amp; Maintenance</h3>
+        <p>AC repair and maintenance in Dubai Creek Harbour covers split and ducted systems in apartments and villas, each with its own outdoor condenser. An AC that runs constantly but will not cool usually has clogged filters, a dirty coil, low refrigerant from a leak, or a failing capacitor. We find the cause first, clean coils and drains, and repair compressors, thermostats, fan motors and capacitors.</p>
+        <ul>
+          <li>Emergency AC repairs</li>
+          <li>Ducted AC cleaning and repair</li>
+          <li>Compressor repairs and replacement</li>
+          <li>Thermostat fitting</li>
+          <li>Fan motor and capacitor replacement</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#electrician">Electrician Dubai</a></h3>
-        <p>Light fitting, switches, breakers and fan fitting for apartments and villas.</p>
+        <h3>Plumbing</h3>
+        <p>Plumbing in Dubai Creek Harbour covers apartment risers and valves on one side, and villa booster pumps, roof tanks and garden lines on the other. Low pressure is usually an apartment or building fault, not a DEWA fault, while drains block with grease, hair and limescale in both. We find leaks, clear drains and repair the scale damage Dubai water leaves on taps, shower heads and valves.</p>
+        <ul>
+          <li>Leak finding and repair</li>
+          <li>Drain clearing</li>
+          <li>Pipe repairs and replacement</li>
+          <li>New pipe installation</li>
+          <li>Kitchen and bathroom plumbing</li>
+          <li>Water heater fitting</li>
+          <li>Toilet and sink fitting</li>
+          <li>Emergency plumbing</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#carpenter">Carpenter Dubai</a></h3>
-        <p>Door, cabinet and wardrobe repairs for apartments and villas, fitted and finished in place.</p>
+        <h3>Electrical Work</h3>
+        <p>Electrical work in Dubai Creek Harbour starts with finding which circuit and which appliance is at fault. A breaker that keeps tripping is a protection device reporting a real problem: AC startup load in summer, a water heater element leaking to earth, or moisture in a socket. Electrical work in Dubai must follow DEWA regulations, and our Dubai DET licence is there to be checked.</p>
+        <ul>
+          <li>Light fitting (LEDs, chandeliers, spotlights)</li>
+          <li>Switch and socket fitting</li>
+          <li>Breaker and fuse work</li>
+          <li>Exhaust and ceiling fan fitting</li>
+          <li>Electrical inspection and maintenance</li>
+          <li>Emergency electrical</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#painting">Painting Services Dubai</a></h3>
-        <p>Indoor wall and ceiling painting for apartments and villas, with the moisture source fixed before any paint goes on.</p>
+        <h3>Carpentry &amp; Woodwork</h3>
+        <p>Carpentry and woodwork in Dubai Creek Harbour covers doors that swell and stick in bathroom steam and humid air, and kitchen cabinets and wardrobes in apartments and villas. We adjust hinges, plane only the binding edge and seal it so the door does not swell back next season. Cabinets and wardrobes are fitted and repaired in place.</p>
+        <ul>
+          <li>Door and window repairs</li>
+          <li>Kitchen cabinet fitting</li>
+          <li>Wood polishing and refinishing</li>
+          <li>Wardrobe and closet fitting</li>
+        </ul>
       </article>
       <article class="sub-card">
-        <h3><a href="/#villa-maintenance">Villa Maintenance Dubai</a></h3>
-        <p>Whole-property maintenance for apartments and villas, one team for every trade.</p>
+        <h3>Painting &amp; Renovation</h3>
+        <p>Painting and renovation in Dubai Creek Harbour starts with the moisture source, because peeling paint is almost always a leaking AC drain, condensation on a cold wall, or bathroom steam. Even in a newer home, repainting over a damp wall brings the peeling back. We fix the source first, then prepare, prime and repaint, and cover full apartment and villa renovation with the same team.</p>
+        <ul>
+          <li>Indoor wall painting</li>
+          <li>Ceiling painting and repairs</li>
+          <li>Textured painting</li>
+          <li>Villa and house renovation</li>
+          <li>Apartment renovation</li>
+          <li>Waterproofing and crack repair</li>
+        </ul>
+      </article>
+      <article class="sub-card">
+        <h3>Villa &amp; Building Maintenance</h3>
+        <p>Villa and building maintenance in Dubai Creek Harbour means one team for the whole property: water heater, AC, plumbing, electrical, carpentry and painting under one call. Villas get whole-home cover, and apartments get the same trades inside the unit, 24/7, for owners, landlords and tenants. Move-in and move-out work is covered too.</p>
+        <ul>
+          <li>AC maintenance</li>
+          <li>Electrical maintenance</li>
+          <li>Plumbing and leak repair</li>
+          <li>Painting and renovation</li>
+          <li>Carpentry</li>
+          <li>Apartment maintenance, 24/7</li>
+        </ul>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ LICENCE AND TRUST (the mentor's "everything" on an area page) ============ -->
+<!-- ============ LICENCE AND TRUST ============ -->
 <section class="licence">
   <div class="wrap licence-inner">
     <h2>Licensed by Dubai DET, License No. 1465193</h2>
-    <p>Ardh Al Taqwa holds a registered professional licence with the Dubai Department of Economy and Tourism. A licence means our work is checked against Dubai&rsquo;s rules. The team that enters your Dubai Creek Harbour home is a registered company, not a stranger from a classified ad.</p>
+    <p>Ardh Al Taqwa holds a registered professional licence with the Dubai Department of Economy and Tourism. A licence means our work is checked against Dubai&rsquo;s rules. The team that enters your Dubai Creek Harbour apartment or villa is a registered company, not a stranger from a classified ad.</p>
     <p>Our licence covers air-conditioning installation and maintenance, plumbing and sanitary installation, and carpentry and wood flooring, the core trades your home depends on. We have 12+ years of experience in Dubai, our emergency line is answered 24/7, and you get a quote before any work starts.</p>
   </div>
 </section>
@@ -255,24 +400,28 @@
 <!-- ============ DEEP Q&A, DUBAI CREEK HARBOUR-SPECIFIC ============ -->
 <section class="deep-qa">
   <div class="wrap">
-    <h2>Common AC Problems in Dubai Creek Harbour</h2>
+    <h2>Common Problems in Dubai Creek Harbour Homes</h2>
     <p class="section-intro">Apartments and villas in Dubai Creek Harbour cool with split and ducted systems, so the faults are the ones every Dubai homeowner meets. Here are the honest answers.</p>
     <div class="qa-list">
       <div class="qa-block">
         <h3>Why is my AC not cooling in my Dubai Creek Harbour apartment?</h3>
-        <p>Your AC runs constantly but the apartment just will not get cold. Nine times out of ten it is clogged filters or a dirty coil, low refrigerant, which means a leak, not gas running out, or a failing capacitor with the compressor not engaging. Check the filter first: hold it up to the light, and if you cannot see light through it, clean it. One more thing to know: at 3 pm in August every unit in Dubai struggles, so judge the cooling in the evening.</p>
+        <p>Nine times out of ten it is clogged filters or a dirty coil, low refrigerant, which means a leak, not gas running out, or a failing capacitor with the compressor not engaging. Your AC runs constantly but the apartment just will not get cold.</p>
+        <p>Check the filter first: hold it up to the light, and if you cannot see light through it, clean it. One more thing to know: at 3 pm in August every unit in Dubai struggles, so judge the cooling in the evening.</p>
       </div>
       <div class="qa-block">
         <h3>Why is my AC leaking water inside?</h3>
-        <p>In most cases, the condensate drain line is blocked. Dust and moisture form sludge, algae grows in warm standing water, and the drain pan overflows into the ceiling. The stain appears on the ceiling, often away from the unit itself, and a ceiling stain is rarely a roof leak. Dubai&rsquo;s Green Building System (Al Safat) requires proper condensate drainage, so a blocked drain is a maintenance fault, not a building fault. A disconnected or badly sloped drain pipe, common after cheap installs or renovations, does the same thing.</p>
+        <p>In most cases, the condensate drain line is blocked. Dust and moisture form sludge, algae grows in warm standing water, and the drain pan overflows into the ceiling.</p>
+        <p>The stain appears on the ceiling, often away from the unit itself, and a ceiling stain is rarely a roof leak. Dubai&rsquo;s Green Building System (Al Safat) requires proper condensate drainage, so a blocked drain is a maintenance fault, not a building fault. A disconnected or badly sloped drain pipe, common after cheap installs or renovations, does the same thing.</p>
       </div>
       <div class="qa-block">
-        <h3>Who pays for AC repair in Dubai Creek Harbour, landlord or tenant?</h3>
-        <p>Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home, unless the lease says otherwise. Routine upkeep, like filter and coil cleaning and the annual service, is usually the tenant&rsquo;s. Plant failure, like a seized compressor, a failed control board, or a refrigerant leak from a cracked part, is usually the landlord&rsquo;s. Check the Ejari maintenance clause first. The &ldquo;500-dirham rule&rdquo; is not in the law, it only applies if the contract says so.</p>
+        <h3>Who pays for repairs in Dubai Creek Harbour, landlord or tenant?</h3>
+        <p>Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant&rsquo;s use of the home, unless the lease says otherwise. Routine upkeep, like filter and coil cleaning and the annual service, is usually the tenant&rsquo;s.</p>
+        <p>Plant failure, like a seized compressor, a failed control board, or a refrigerant leak from a cracked part, is usually the landlord&rsquo;s. Check the Ejari maintenance clause first. The &ldquo;500-dirham rule&rdquo; is not in the law, it only applies if the contract says so.</p>
       </div>
       <div class="qa-block">
         <h3>How often should I service my AC in Dubai Creek Harbour?</h3>
-        <p>Filters need cleaning every 2 to 3 months in Dubai dust, and a full AC service once a year before summer. The drain and coil need checking at the same time, because a blocked drain is the single biggest cause of leaks and musty smells. Villas need duct and coil cleaning, while apartments usually need filter cleaning, and ducts in villas need cleaning every 12 to 18 months, against every 18 to 24 months in apartments. Service before summer starts, and again after it, so a small fault does not become a July breakdown.</p>
+        <p>Filters need cleaning every 2 to 3 months in Dubai dust, and a full AC service once a year before summer. The drain and coil need checking at the same time, because a blocked drain is the single biggest cause of leaks and musty smells.</p>
+        <p>Villas need duct and coil cleaning, while apartments usually need filter cleaning, and ducts in villas need cleaning every 12 to 18 months, against every 18 to 24 months in apartments. Service before summer starts, and again after it, so a small fault does not become a July breakdown.</p>
       </div>
 
       <h3 class="qa-table-title">Apartment vs Villa AC Service in Dubai Creek Harbour</h3>
@@ -309,11 +458,6 @@
           </tbody>
         </table>
       </div>
-
-      <div class="qa-block" style="margin-top: 30px;">
-        <h3>How fast can a technician reach Dubai Creek Harbour?</h3>
-        <p>Our office is at Sharaf DG, and our emergency line is answered 24/7. A technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398 and tell us your building or villa and the fault, so the visit is planned around it.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -321,8 +465,8 @@
 <!-- ============ NEARBY AREAS ============ -->
 <section class="page-areas">
   <div class="wrap">
-    <h2>AC Repair in Nearby Dubai Areas</h2>
-    <p class="section-intro">Our AC team also covers these nearby Dubai areas.</p>
+    <h2>Technical Services in Nearby Dubai Areas</h2>
+    <p class="section-intro">We provide the same seven services in these nearby Dubai areas.</p>
     <ul class="area-names">
       <li><a href="/ac-repair-downtown-dubai/">Downtown Dubai</a></li>
       <li><a href="/ac-repair-business-bay/">Business Bay</a></li>
@@ -340,31 +484,31 @@
 <section class="faq">
   <div class="wrap faq-inner">
     <h2>Frequently Asked Questions</h2>
-    <p class="section-intro">AC questions Dubai Creek Harbour residents ask, answered in full.</p>
+    <p class="section-intro">Questions Dubai Creek Harbour residents ask, answered in full.</p>
     <div class="faq-list">
     <details>
-      <summary>Why is my AC making a loud noise in my Dubai Creek Harbour home?</summary>
-      <p>Each sound points to a different fault. Rattling usually means a loose panel, a loose screw, or debris in the fan. Buzzing or humming with no cooling usually means a failing capacitor. A high-pitched squeal means a worn fan motor bearing. Grinding means a bearing has already failed, and the motor can seize at any time. A steady hiss can mean a refrigerant leak. A loud bang or repeated thudding from the outdoor unit can mean a compressor problem. Switch the unit off if it grinds, bangs or hums without cooling, and book a visit. A fan motor costs far less than a compressor, so a noise caught early is a cheap fix.</p>
+      <summary>How fast can a technician reach Dubai Creek Harbour?</summary>
+      <p>A technician comes the same day, and our emergency line is answered 24/7. Our office is at Sharaf DG, and the same visit can cover water heater, AC, plumbing, electrical, carpentry, painting and maintenance jobs. Call +971 58 887 4398 and tell us your building or villa and the fault, so the visit is planned around it.</p>
+    </details>
+    <details>
+      <summary>Why does my breaker keep tripping?</summary>
+      <p>A breaker that trips repeatedly is a protection device reporting a real fault, so never force it back on. In Dubai homes the most frequent cause is the AC pulling too much current on startup in summer, followed by a water heater element leaking to earth and moisture in sockets. If the wider switch with the test button trips, current is leaking to earth and a whole group of circuits goes off at once. Unplug everything on the circuit, reset once, then plug back one appliance at a time: the one that trips it is the culprit. If a socket is warm or smells of burning, stop and call an electrician.</p>
+    </details>
+    <details>
+      <summary>Why is my water heater not heating?</summary>
+      <p>No hot water usually comes down to a failed heating element, a faulty thermostat, or limescale building up on the element from Dubai water. First check the isolator switch and the breaker, because a heater that trips the wider test-button switch is leaking current to earth and must stay off until it is checked. If the water is warm rather than hot, the thermostat or a scaled element is the usual cause. We test the element and thermostat before recommending replacement, and fit 50L and 80L units when the tank itself has failed.</p>
+    </details>
+    <details>
+      <summary>Why is my water pressure so low?</summary>
+      <p>Low pressure is usually an apartment, villa or building fault, not a DEWA fault. Inside the home, limescale clogs tap aerators and shower heads, and a failing pressure-reducing valve can starve the whole flat. In a villa, check the booster pump and roof tank first. One test tells you where to look: if only one tap is weak, it is that tap; if every tap is weak, it is the home or the building. A sudden drop in pressure is a hidden leak until proven otherwise.</p>
+    </details>
+    <details>
+      <summary>Why is paint peeling off my walls?</summary>
+      <p>Almost always moisture behind the paint: a leaking AC drain or pipe, bathroom steam, or condensation forming on a wall kept cold by the AC. Peeling near an AC unit or window points to condensation, a bathroom ceiling points to steam, and peeling at the base of a wall points to a pipe leak. Repainting without fixing the source brings the problem back, which is why the same wall gets repainted three times. We find and fix the moisture first, then scrape, dry, prime and repaint.</p>
     </details>
     <details>
       <summary>Why does my AC smell musty when it starts?</summary>
-      <p>Mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean.</p>
-    </details>
-    <details>
-      <summary>Why is my DEWA bill so high in summer?</summary>
-      <p>Air conditioning is 60 to 70% of a typical Dubai home&rsquo;s summer electricity use, and DEWA charges more per unit the more you use, so the same AC costs more per hour in August than in February. Set the thermostat to 24&deg;C, not 18&deg;C, and service the AC regularly. That is the single most repeated saving advice in Dubai.</p>
-    </details>
-    <details>
-      <summary>What should I check before calling an AC technician in Dubai Creek Harbour?</summary>
-      <p>Five quick checks, from the Dubai AC Survival Guide. Check the circuit breaker, and reset it once only. Check the thermostat batteries, and that it is set to cool. Check the air filter, the number one cause of bad performance. Check that all vents are open and not blocked, and that the outdoor unit is not smothered. Check the outdoor unit is clear of dust and sand, and that nothing is blocking the airflow around it.</p>
-    </details>
-    <details>
-      <summary>Does my AC need a gas refill?</summary>
-      <p>Low gas always means a leak, not gas running out, so the leak has to be found and fixed first. A refill on its own will not last, and topping up without finding the leak wastes money. If your AC keeps losing cooling a few weeks after a refill, the leak is still there.</p>
-    </details>
-    <details>
-      <summary>What is the difference between AC maintenance and AC repair?</summary>
-      <p>Maintenance is proactive, repair is reactive. Maintenance is the scheduled visit before summer: cleaning the filters, coil and drain, checking the parts, and catching a small fault before it becomes a July breakdown. Repair is the visit after something has already failed: a compressor that will not start, a leak, a fan motor that has seized. A maintained system breaks down less, cools better, and costs less on DEWA than one that only gets attention when it stops.</p>
+      <p>Mould on the permanently wet evaporator coil, in a blocked condensate drain or full drain tray, or inside the ducts. It is strongest in the first minutes of operation and worst in September, after a humid summer. A filter change will not fix it. The coil and drain need a proper clean, and that clean belongs in the annual service before summer.</p>
     </details>
     </div>
   </div>
@@ -373,8 +517,8 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="final-cta">
   <div class="wrap">
-    <h2>Need an AC Technician in Dubai Creek Harbour Today?</h2>
-    <p>One call covers AC repair and maintenance in Dubai Creek Harbour, split and ducted systems, with a quote before work starts and 24/7 emergency response.</p>
+    <h2>Need a Technician in Dubai Creek Harbour Today?</h2>
+    <p>One call covers water heater, AC, plumbing, electrical, carpentry, painting and maintenance in Dubai Creek Harbour, with a quote before work starts and 24/7 emergency response.</p>
     <a class="btn-white-pill" href="tel:+971588874398">Call +971 58 887 4398</a>
     <p class="final-cta-note">Licensed &middot; Dubai DET, License No. 1465193. Quote before work starts.</p>
   </div>
@@ -386,7 +530,7 @@
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <span class="footer-logo-box"><img class="footer-logo" src="/images/logo.webp" alt="Ardh Al Taqwa Technical Services" width="766" height="250"></span>
-      <p>Technical services Dubai: AC, plumbing, electrical, carpentry, painting, villa and apartment maintenance, 24/7.</p>
+      <p>Technical services Dubai: water heater, AC, plumbing, electrical, carpentry, painting, villa and apartment maintenance, 24/7.</p>
       <p>Licensed &middot; Dubai DET, License No. 1465193</p>
       <p>Office No. 33, 3rd Floor, CBD Building, Sharaf DG, Dubai, United Arab Emirates</p>
       <p><a href="tel:+971588874398">+971 58 887 4398</a> &bull; <a href="mailto:info@ardhaltaqwa.com">info@ardhaltaqwa.com</a> &bull; <a href="mailto:alihaider@ardhaltaqwa.com">alihaider@ardhaltaqwa.com</a></p>
@@ -400,6 +544,7 @@
     <div class="footer-col">
       <h3>Services</h3>
       <ul>
+        <li><a href="/water-heater-repair-dubai/">Water Heater Repair Dubai</a></li>
         <li><a href="/ac-repair-dubai/">AC Repair Dubai</a></li>
         <li><a href="/plumber-in-dubai/">Plumber in Dubai</a></li>
         <li><a href="/#electrician">Electrician Dubai</a></li>
@@ -419,7 +564,7 @@
         <li><a href="/ac-repair-jbr/">JBR</a></li>
         <li><a href="/ac-repair-jlt/">JLT</a></li>
         <li><a href="/ac-repair-jvc/">JVC</a></li>
-        <li><a href="/ac-repair-dubai-creek-harbour/">Creek Harbor</a></li>
+        <li><a href="/ac-repair-dubai-creek-harbour/" class="active">Creek Harbor</a></li>
       </ul>
     </div>
   </div>
