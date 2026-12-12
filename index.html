@@ -38,108 +38,337 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Ardh Al Taqwa Technical Services",
-  "description": "Technical services company in Dubai: AC repair and maintenance, plumbing, electrical work, carpentry and woodwork, painting and renovation, villa and building maintenance. 24/7 emergency service.",
-  "url": "https://ardhaltaqwa.com/",
-  "sameAs": ["https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr", "https://www.instagram.com/ardhaltaqwatecservice/"],
-  "telephone": "+971588874398",
-  "email": "info@ardhaltaqwa.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Office No. 33, 3rd Floor, CBD Building, Sharaf DG",
-    "addressLocality": "Dubai",
-    "addressCountry": "AE"
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-    "opens": "00:00",
-    "closes": "23:59"
-  },
-  "areaServed": ["Downtown","Business Bay","City Walk","Marina","Palm","JBR","JLT","JVC","Creek Harbor"]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Why is paint peeling off my walls in Dubai?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Moisture behind the paint is the usual cause in Dubai: a leak, rising damp or humidity getting through the wall. Repainting over damp paint peels again: the moisture source has to be fixed first, and the wall must be dry, under 12% moisture, before new paint goes on."
+      "@type": "Organization",
+      "@id": "https://ardhaltaqwa.com/#organization",
+      "name": "Ardh Al Taqwa Technical Services",
+      "url": "https://ardhaltaqwa.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ardhaltaqwa.com/images/logo.webp"
+      },
+      "sameAs": [
+        "https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr",
+        "https://www.instagram.com/ardhaltaqwatecservice/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ardhaltaqwa.com/#website",
+      "url": "https://ardhaltaqwa.com/",
+      "name": "Ardh Al Taqwa Technical Services",
+      "alternateName": "Technical Services Company in Dubai",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://ardhaltaqwa.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://ardhaltaqwa.com/#business"
       }
     },
     {
-      "@type": "Question",
-      "name": "Why does my AC smell musty when it starts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mould on the cooling coil, in the drain tray or inside the ducts, worst in September after a humid summer. A filter change will not fix it; the coil and drain need a proper clean."
+      "@type": "WebPage",
+      "@id": "https://ardhaltaqwa.com/#webpage",
+      "url": "https://ardhaltaqwa.com/",
+      "name": "Technical Services Company in Dubai | 24/7 Emergency | Ardh Al Taqwa",
+      "description": "Technical services company in Dubai. 24/7 emergency. AC repair, plumbing, electrical, carpentry, painting & villa maintenance. Call +971 58 887 4398.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://ardhaltaqwa.com/#website"
+      },
+      "about": {
+        "@id": "https://ardhaltaqwa.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://ardhaltaqwa.com/#breadcrumb"
       }
     },
     {
-      "@type": "Question",
-      "name": "Why is my AC leaking water inside?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usually a blocked condensate drain. Dust and algae clog the line, the tray overflows, and water stains the ceiling. A drain clearing fixes it; a ceiling stain is rarely a roof leak."
-      }
+      "@type": "BreadcrumbList",
+      "@id": "https://ardhaltaqwa.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ardhaltaqwa.com/"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "Why is my DEWA bill so high in summer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Air conditioning can be 60–70% of a home’s summer electricity use, and DEWA charges more per unit the more you use. A dirty AC works harder and costs more. Regular servicing and 24°C on the thermostat keep it down."
-      }
+      "@type": "FAQPage",
+      "@id": "https://ardhaltaqwa.com/#faq",
+      "isPartOf": {
+        "@id": "https://ardhaltaqwa.com/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is paint peeling off my walls in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Moisture behind the paint is the usual cause in Dubai: a leak, rising damp or humidity getting through the wall. Repainting over damp paint peels again: the moisture source has to be fixed first, and the wall must be dry, under 12% moisture, before new paint goes on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my AC smell musty when it starts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mould on the cooling coil, in the drain tray or inside the ducts, worst in September after a humid summer. A filter change will not fix it; the coil and drain need a proper clean."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my AC leaking water inside?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually a blocked condensate drain. Dust and algae clog the line, the tray overflows, and water stains the ceiling. A drain clearing fixes it; a ceiling stain is rarely a roof leak."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my DEWA bill so high in summer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Air conditioning can be 60–70% of a home’s summer electricity use, and DEWA charges more per unit the more you use. A dirty AC works harder and costs more. Regular servicing and 24°C on the thermostat keep it down."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I repair or replace my AC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Repair it when the fault is a single part: a capacitor, fan motor or thermostat. Consider replacing when the compressor fails on an old unit, or the same fault keeps coming back. And refrigerant never “runs out”. Low gas means a leak, so a refill without a leak check is money wasted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if my AC needs a gas refill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weak cooling, ice on the pipes, or a hissing sound near the unit. Low gas always means a leak somewhere. A refill on its own will not last, the leak has to be found and fixed first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is same-day AC repair available in Dubai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our emergency line is answered 24/7, and a technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays for AC repair in Dubai, tenant or landlord?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant’s use of the home, unless the lease says otherwise. Routine upkeep, like filter cleaning, is usually the tenant’s. Many landlords arrange property maintenance Dubai homes need through one team, so routine upkeep never falls behind. Check the Ejari maintenance clause first."
+          }
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "Should I repair or replace my AC?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Repair it when the fault is a single part: a capacitor, fan motor or thermostat. Consider replacing when the compressor fails on an old unit, or the same fault keeps coming back. And refrigerant never “runs out”. Low gas means a leak, so a refill without a leak check is money wasted."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I know if my AC needs a gas refill?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Weak cooling, ice on the pipes, or a hissing sound near the unit. Low gas always means a leak somewhere. A refill on its own will not last, the leak has to be found and fixed first."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is same-day AC repair available in Dubai?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, our emergency line is answered 24/7, and a technician comes the same day for AC breakdowns, leaks and power faults. Call +971 58 887 4398."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who pays for AC repair in Dubai, tenant or landlord?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Under Dubai Law No. 26 of 2007 (Article 16), the landlord is responsible for maintenance and repairs that affect the tenant’s use of the home, unless the lease says otherwise. Routine upkeep, like filter cleaning, is usually the tenant’s. Many landlords arrange property maintenance Dubai homes need through one team, so routine upkeep never falls behind. Check the Ejari maintenance clause first."
+      "@type": [
+        "LocalBusiness",
+        "HomeAndConstructionBusiness"
+      ],
+      "@id": "https://ardhaltaqwa.com/#business",
+      "name": "Ardh Al Taqwa Technical Services",
+      "description": "Licensed technical services company in Dubai offering water heater repair, AC repair and maintenance, plumbing, electrical work, carpentry and woodwork, painting and renovation, and villa and building maintenance across nine Dubai areas, with 24/7 emergency service.",
+      "url": "https://ardhaltaqwa.com/",
+      "telephone": "+971588874398",
+      "email": "info@ardhaltaqwa.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ardhaltaqwa.com/images/logo.webp"
+      },
+      "image": "https://ardhaltaqwa.com/images/logo.webp",
+      "sameAs": [
+        "https://www.facebook.com/share/1Kudy4Rzad/?mibextid=wwXIfr",
+        "https://www.instagram.com/ardhaltaqwatecservice/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Office No. 33, 3rd Floor, CBD Building, Sharaf DG",
+        "addressLocality": "Dubai",
+        "addressCountry": "AE"
+      },
+      "openingHours": "Mo-Su 00:00-24:00",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Downtown Dubai",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Business Bay",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "City Walk",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Marina",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Palm Jumeirah",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "JBR",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "JLT",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "JVC",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "Dubai Creek Harbour",
+          "containedInPlace": {
+            "@type": "City",
+            "name": "Dubai"
+          }
+        }
+      ],
+      "serviceType": [
+        "Water Heater Repair",
+        "AC Repair & Maintenance",
+        "Plumbing",
+        "Electrical Work",
+        "Carpentry & Woodwork",
+        "Painting & Renovation",
+        "Villa & Building Maintenance"
+      ],
+      "knowsAbout": [
+        "Chilled water FCU systems",
+        "District cooling",
+        "Water heater element and anode rod",
+        "RCD tripping",
+        "Dubai landlord and tenant maintenance responsibility",
+        "Ducted and split AC",
+        "Leak detection",
+        "Condensate drain blockages",
+        "DB board and breaker faults"
+      ],
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "Dubai DET Professional License No. 1465193",
+        "credentialCategory": "Professional License",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Dubai Department of Economy and Tourism"
+        }
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+971588874398",
+        "contactType": "customer service",
+        "areaServed": "Dubai",
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Technical Services in Dubai",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Water Heater Repair"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AC Repair & Maintenance"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Plumbing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Electrical Work"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Carpentry & Woodwork"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Painting & Renovation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Villa & Building Maintenance"
+            }
+          }
+        ]
       }
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Ardh Al Taqwa Technical Services",
-  "url": "https://ardhaltaqwa.vercel.app/"
-}
-</script>
+
+
 </head>
 <body id="home">
 
