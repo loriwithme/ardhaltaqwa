@@ -125,7 +125,7 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
 .hero-checks li { font-size: 14px; font-weight: 600; color: var(--teal-dark); padding-left: 22px; position: relative; }
 .hero-checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--orange); font-weight: 800; }
 .hero-photo img {
-  width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+  width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover;
   border-radius: 14px; box-shadow: 0 10px 30px rgba(10,61,57,.18);
 }
 
@@ -277,7 +277,7 @@ table.compare-table { width: 100%; border-collapse: collapse; font-size: 14.5px;
   transition: box-shadow .15s ease, transform .15s ease;
 }
 .service-card:hover { box-shadow: 0 10px 26px rgba(10,61,57,.16); transform: translateY(-2px); }
-.service-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.service-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .service-card-body { padding: 20px 22px 22px; }
 .service-card h3 { font-size: 19px; color: var(--teal-dark); margin-bottom: 8px; }
 .service-card p { font-size: 15px; color: var(--muted); margin-bottom: 12px; }
@@ -443,6 +443,13 @@ table.compare-table { width: 100%; border-collapse: collapse; font-size: 14.5px;
 }
 .area-names a { font-weight: 700; color: var(--teal-dark); text-decoration: none; font-size: 16px; }
 .area-names a:hover { color: var(--orange-dark); text-decoration: underline; }
+
+/* Area page content photo: fixed 16:9 slot, hero stays background only */
+.area-content-photo { max-width: 920px; margin: 28px auto 0; }
+.area-content-photo img {
+  width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: 16px; box-shadow: 0 8px 28px rgba(10,61,57,.14);
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
