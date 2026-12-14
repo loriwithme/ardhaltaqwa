@@ -552,3 +552,6 @@ table.pricing-table { min-width: 620px; }
 .sub-card-link a { color: var(--orange-dark, #C24E0E); font-weight: 700; text-decoration: none; }
 .sub-card-link a:hover { text-decoration: underline; }
 .hub-areas span { font-weight: 600; color: #33454E; font-size: 16px; }
+.related-reading { max-width: 1180px; margin: 0 auto 36px; padding: 16px 20px; background: var(--bg-soft, #F4F7F7); border-left: 4px solid var(--orange, #F26D21); border-radius: 0 10px 10px 0; font-size: 16px; }
+.related-reading a { color: var(--orange-dark, #C24E0E); font-weight: 600; }
+@media (max-width: 1220px) { .related-reading { margin-left: 20px; margin-right: 20px; } }
