@@ -588,3 +588,77 @@ table.pricing-table { min-width: 620px; }
 .related-reading { max-width: 1180px; margin: 0 auto 36px; padding: 16px 20px; background: var(--bg-soft, #F4F7F7); border-left: 4px solid var(--orange, #F26D21); border-radius: 0 10px 10px 0; font-size: 16px; }
 .related-reading a { color: var(--orange-dark, #C24E0E); font-weight: 600; }
 @media (max-width: 1220px) { .related-reading { margin-left: 20px; margin-right: 20px; } }
+
+/* ---------- Mobile-friendly: 48px tap targets, no horizontal overflow ---------- */
+html, body { max-width: 100%; overflow-x: clip; }
+img, svg, video, iframe { max-width: 100%; }
+img { height: auto; }
+.wrap { width: 100%; }
+[class*="-grid"] > *, .header-inner > *, .utility-inner > *, .emergency-inner > * { min-width: 0; }
+h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
+.table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.footer-brand a, .contact-card a { overflow-wrap: anywhere; }
+
+/* Buttons and primary actions: at least 48px tall */
+.btn, .btn-call, .btn-white-pill {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; max-width: 100%; text-align: center;
+}
+.btn-big { white-space: normal; }
+
+/* Header nav, logo, dropdown */
+.logo-box { min-height: 48px; }
+.main-nav a {
+  display: inline-flex; align-items: center; min-height: 48px;
+  padding: 10px 12px;
+}
+.main-nav .nav-drop-menu a { display: flex; align-items: center; min-height: 48px; }
+
+/* Utility bar: phone, WhatsApp, social icons */
+.utility-phone { display: inline-flex; align-items: center; min-height: 48px; padding: 0 4px; }
+.wa-btn, .wa-btn-small, .contact-card .wa-btn { min-height: 48px; padding: 10px 16px; }
+.social-icons { gap: 2px; }
+.social-icons a {
+  width: 48px; height: 48px; align-items: center; justify-content: center;
+}
+
+/* Card, list and footer links */
+.service-card a, .area-card h3 a, .view-all a, .area-names a,
+.sub-card-link a, .related-reading a, .more-services-note a,
+.blog-read, .wh-more {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 6px 2px;
+}
+.area-names { gap: 2px 24px; }
+.footer-col li { margin-bottom: 0; }
+.footer-col a, .footer-brand a {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 6px 2px;
+}
+.footer-logo-box { min-height: 48px; }
+.faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 48px;
+}
+.faq summary::after { float: none; flex-shrink: 0; }
+
+/* Floating call / WhatsApp: comfortably spaced 52px targets */
+.floating-buttons { right: 16px; bottom: 16px; gap: 12px; }
+.floating-buttons a { width: 52px; height: 52px; }
+
+@media (max-width: 640px) {
+  .wrap { padding-left: 16px; padding-right: 16px; }
+  .utility-inner { gap: 2px 10px; }
+  .utility-right { margin-left: 0; flex-wrap: wrap; }
+  .header-inner { gap: 6px 12px; }
+  .logo-box img { max-width: 52vw; }
+  .main-nav { gap: 2px; }
+  .main-nav a { padding: 10px; font-size: 14.5px; }
+  .main-nav .nav-drop-menu { max-width: calc(100vw - 32px); }
+  .main-nav .nav-drop-menu a { white-space: normal; }
+  .btn-call { padding: 10px 16px; }
+  .hero-cta .btn, .emergency-inner .btn { width: 100%; min-height: 52px; }
+  .btn-white-pill { width: 100%; min-height: 56px; padding: 14px 20px; white-space: normal; }
+  .trust-stats-five .trust-num { font-size: 28px; }
+  .trust-stats-five .trust-num-licence { font-size: 28px; }
+  .floating-buttons a { width: 52px; height: 52px; }
+  .footer-grid { gap: 12px; }
+}
