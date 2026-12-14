@@ -19,7 +19,7 @@ Email: info@ardhaltaqwa.com
 
 ## Areas served
 
-40 areas across Dubai. 19 areas have dedicated pages: Jumeirah, Palm Jumeirah, Dubai Marina, JBR, Bluewaters Island, Downtown Dubai, Business Bay, Emirates Hills, Jumeirah Islands, Jumeirah Golf Estates, Dubai Hills Estate, Al Barari, Jumeirah Bay Island, Pearl Jumeirah, City Walk, Dubai Harbour, Dubai Creek Harbour, JLT and JVC. Area pages follow https://ardhaltaqwa.com/ac-repair-<area>/ pattern.
+Areas across Dubai, from Palm Jumeirah villas to JVC apartments. Dedicated area pages: Jumeirah, Palm Jumeirah, Dubai Marina, JBR, Bluewaters Island, Downtown Dubai, Business Bay, Emirates Hills, Jumeirah Islands, Jumeirah Golf Estates, Dubai Hills Estate, Al Barari, Jumeirah Bay Island, Pearl Jumeirah, City Walk, Dubai Harbour, Dubai Creek Harbour, JLT and JVC. Area pages follow https://ardhaltaqwa.com/ac-repair-<area>/ pattern.
 
 ## More
 
@@ -28,4 +28,4 @@ Email: info@ardhaltaqwa.com
 - [Blog](https://ardhaltaqwa.com/blog/): practical guides on AC leaks, allergies, water heaters, DEWA bills, humidity doors and peeling paint in Dubai homes.
 - [Sitemap](https://ardhaltaqwa.com/sitemap.xml)
 
-Areas hub: https://ardhaltaqwa.com/areas/ (40 Dubai areas served)
+Areas hub: https://ardhaltaqwa.com/areas/ (areas served across Dubai)
