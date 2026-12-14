@@ -552,6 +552,12 @@ table.pricing-table { min-width: 620px; }
 .sub-card-link a { color: var(--orange-dark, #C24E0E); font-weight: 700; text-decoration: none; }
 .sub-card-link a:hover { text-decoration: underline; }
 .hub-areas span { font-weight: 600; color: #33454E; font-size: 16px; }
+/* Areas hub: 40 area cards, homepage card design, uniform height */
+.hub-grid { grid-auto-rows: 1fr; margin-top: 28px; }
+.hub-card { position: relative; display: flex; flex-direction: column; height: 100%; }
+.hub-card .area-loc { margin-top: auto; padding-top: 6px; }
+.hub-card-link::after { content: ""; position: absolute; inset: 0; }
+.hub-card:has(.hub-card-link):hover { border-color: var(--orange); box-shadow: 0 6px 18px rgba(10,61,57,.10); }
 .related-reading { max-width: 1180px; margin: 0 auto 36px; padding: 16px 20px; background: var(--bg-soft, #F4F7F7); border-left: 4px solid var(--orange, #F26D21); border-radius: 0 10px 10px 0; font-size: 16px; }
 .related-reading a { color: var(--orange-dark, #C24E0E); font-weight: 600; }
 @media (max-width: 1220px) { .related-reading { margin-left: 20px; margin-right: 20px; } }
