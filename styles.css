@@ -158,6 +158,13 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
 .intro-text-card h2 { text-align: left; font-size: 29px; margin-bottom: 14px; }
 .intro-text-card > p { color: #33454E; margin-bottom: 12px; font-size: 16px; }
 .intro-text-card a { font-weight: 600; }
+.intro-text-card > p.bold-q { color: var(--ink); font-size: 17px; margin: 18px 0 8px; }
+.bold-q-list { list-style: none; margin: 0 0 12px; }
+.bold-q-list li { color: #33454E; font-size: 16px; padding: 4px 0 4px 22px; position: relative; }
+.bold-q-list li::before {
+  content: ""; position: absolute; left: 0; top: 13px;
+  width: 9px; height: 9px; border-radius: 50%; background: var(--orange);
+}
 .intro-checks { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; margin: 18px 0 22px; }
 .intro-checks li { font-size: 14.5px; font-weight: 600; color: var(--ink); padding-left: 26px; position: relative; }
 .intro-checks li::before {
