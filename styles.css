@@ -548,3 +548,6 @@ table.pricing-table { min-width: 620px; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .floating-buttons a { width: 48px; height: 48px; }
 }
+.sub-card-link { margin-top: 12px; }
+.sub-card-link a { color: var(--orange-dark, #C24E0E); font-weight: 700; text-decoration: none; }
+.sub-card-link a:hover { text-decoration: underline; }
