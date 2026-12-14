@@ -145,14 +145,14 @@ h2 { font-size: 30px; text-align: center; margin-bottom: 10px; }
   letter-spacing: 1.2px; color: #CDE6E1;
 }
 
-/* Homepage trial: licence as fifth trust stat */
+/* Licence as fifth trust stat, site-wide */
 .trust-bar-five .trust-inner { padding-top: 20px; padding-bottom: 20px; }
 .trust-stats-five {
   grid-template-columns: repeat(5, 1fr);
   gap: 12px 18px; max-width: 1180px;
 }
 .trust-stats-five .trust-num { font-size: 36px; }
-.trust-stats-five .trust-num-licence { font-size: 31px; color: #FFB27A; }
+.trust-stats-five .trust-num-licence { font-size: 33px; font-weight: 900; color: #FF9E57; letter-spacing: .3px; }
 .trust-stats-five .trust-label { line-height: 1.45; }
 @media (max-width: 900px) {
   .trust-stats-five { grid-template-columns: repeat(3, 1fr); }
