@@ -27,8 +27,8 @@ villa & building maintenance — 24/7 emergency).
   (image right) with real Dubai context, questions answered inside the
   service sections, and detailed FAQ answers.
 - Real data only: no invented prices, licence claims or statistics. The
-  "12+ Years" and "4.9 / 5.0, 2000+ customers" claims are the client's
-  own published claims, added at the user's direction and pending her
-  confirmation — shown as plain text only, no rating schema.
+  "7 Years", "3000+ happy clients" and "4.9 / 5.0" claims are the
+  client's own claims, confirmed by the client on 2026-12-14
+  (founding/licence date 15 October 2019) — shown as plain text only, no rating schema.
 - Slug plan for future service/area pages is recorded in a comment at the
   top of `index.html`.
