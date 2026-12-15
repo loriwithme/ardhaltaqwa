@@ -662,3 +662,18 @@ h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
   .floating-buttons a { width: 52px; height: 52px; }
   .footer-grid { gap: 12px; }
 }
+
+/* Utility bar back to previous compact height (48px tap rule made it tall).
+   Desktop: slim bar as before. Mobile: balanced 40px targets, no tall bar. */
+.utility-inner { padding-top: 6px; padding-bottom: 6px; }
+.utility-phone { min-height: 0; padding: 3px 4px; }
+.utility-bar .wa-btn, .utility-bar .wa-btn-small { min-height: 0; padding: 4px 12px; }
+.utility-bar .social-icons { gap: 8px; }
+.utility-bar .social-icons a { width: auto; height: auto; padding: 4px; }
+@media (max-width: 640px) {
+  .utility-inner { padding-top: 4px; padding-bottom: 4px; }
+  .utility-phone { min-height: 40px; padding: 8px 4px; }
+  .utility-bar .wa-btn, .utility-bar .wa-btn-small { min-height: 40px; padding: 8px 14px; }
+  .utility-bar .social-icons { gap: 2px; }
+  .utility-bar .social-icons a { width: 40px; height: 40px; padding: 0; }
+}
