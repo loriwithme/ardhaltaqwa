@@ -19,7 +19,7 @@ Email: info@ardhaltaqwa.com
 
 ## Areas served
 
-Areas across Dubai, from Palm Jumeirah villas to JVC apartments. Dedicated area pages for communities across Dubai, from Palm Jumeirah and Jumeirah villas to JVC, Arjan and Barsha Heights apartments. Area pages follow https://ardhaltaqwa.com/ac-repair-<area>/ pattern, and the areas hub lists every community served.
+Areas across Dubai, from Palm Jumeirah villas to JVC apartments. Dedicated area pages for communities across Dubai, from Palm Jumeirah and Jumeirah villas to JVC, Arjan and Barsha Heights apartments. Area pages follow https://ardhaltaqwa.com/technical-services-<area>/ pattern, and the areas hub lists every community served.
 
 ## More
 
