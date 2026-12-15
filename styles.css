@@ -677,3 +677,17 @@ h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
   .utility-bar .social-icons { gap: 2px; }
   .utility-bar .social-icons a { width: 40px; height: 40px; padding: 0; }
 }
+
+/* Footer back to compact height (48px tap rule made it tall).
+   Desktop: slim links as before. Mobile: balanced 40px targets. */
+.footer-grid { padding-top: 36px; padding-bottom: 28px; }
+.footer-col li { margin-bottom: 7px; }
+.footer-col a, .footer-brand a { display: inline; min-height: 0; padding: 0; }
+.site-footer .social-icons a { width: auto; height: auto; padding: 4px; }
+.footer-logo-box { min-height: 0; }
+@media (max-width: 640px) {
+  .footer-grid { gap: 18px; padding-top: 28px; padding-bottom: 20px; }
+  .footer-col li { margin-bottom: 0; }
+  .footer-col a, .footer-brand a { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 2px; }
+  .site-footer .social-icons a { width: 40px; height: 40px; padding: 0; }
+}
