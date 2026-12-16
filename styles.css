@@ -691,3 +691,43 @@ h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
   .footer-col a, .footer-brand a { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 2px; }
   .site-footer .social-icons a { width: 40px; height: 40px; padding: 0; }
 }
+
+/* ---------- Contact page: compact hero + WhatsApp quote form ---------- */
+.contact-hero { padding: 36px 0 32px; }
+.contact-hero h1 { font-size: 42px; }
+.contact-hero .hero-sub { margin-bottom: 18px; }
+.quote-section { padding: 44px 0 48px; background: var(--muted-bg); }
+.quote-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; align-items: start; }
+.quote-form-card {
+  background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--orange);
+  border-radius: 16px; box-shadow: 0 10px 30px rgba(10,61,57,.12); padding: 28px;
+}
+.quote-form-card h2 { text-align: left; margin-bottom: 6px; }
+.quote-intro { color: var(--muted); font-size: 15px; margin-bottom: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-weight: 700; font-size: 14.5px; color: var(--teal-dark); margin-bottom: 6px; }
+.form-field input, .form-field select, .form-field textarea {
+  width: 100%; min-height: 52px; padding: 12px 14px; font: inherit; font-size: 16px;
+  color: var(--ink); background: #fff; border: 1.5px solid #C9D6D4; border-radius: 10px;
+}
+.form-field textarea { min-height: 110px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+  outline: 3px solid rgba(242,109,33,.35); border-color: var(--orange);
+}
+.quote-submit { width: 100%; min-height: 56px; font-size: 17px; border: 0; cursor: pointer; justify-content: center; }
+.quote-note { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 10px; }
+.quote-side { display: grid; gap: 16px; }
+.quote-side .contact-card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--teal); }
+.contact-faq { padding: 44px 0 48px; }
+@media (max-width: 900px) {
+  .quote-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .contact-hero { padding: 26px 0 24px; }
+  .contact-hero h1 { font-size: 32px; }
+  .quote-section { padding: 28px 0 32px; }
+  .quote-form-card { padding: 20px 16px; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-faq { padding: 32px 0; }
+}
