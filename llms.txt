@@ -29,3 +29,17 @@ Areas across Dubai, from Palm Jumeirah villas to JVC apartments. Dedicated area 
 - [Sitemap](https://ardhaltaqwa.com/sitemap.xml)
 
 Areas hub: https://ardhaltaqwa.com/areas/ (areas served across Dubai)
+
+## Arabic version (النسخة العربية)
+
+- [الصفحة الرئيسية بالعربية](https://ardhaltaqwa.com/ar/): شركة خدمات فنية مرخصة في دبي، طوارئ على مدار الساعة.
+- [تصليح سخان الماء](https://ardhaltaqwa.com/ar/water-heater-repair-dubai/)
+- [تصليح المكيفات](https://ardhaltaqwa.com/ar/ac-repair-dubai/)
+- [سباك في دبي](https://ardhaltaqwa.com/ar/plumber-in-dubai/)
+- [كهربائي في دبي](https://ardhaltaqwa.com/ar/electrician-dubai/)
+- [نجار في دبي](https://ardhaltaqwa.com/ar/carpenter-dubai/)
+- [خدمات الدهان](https://ardhaltaqwa.com/ar/painting-services-dubai/)
+- [صيانة الفلل](https://ardhaltaqwa.com/ar/villa-maintenance-dubai/)
+- [تجهيز المكاتب](https://ardhaltaqwa.com/ar/office-fit-out-dubai/)
+- [من نحن](https://ardhaltaqwa.com/ar/about/)
+- [اتصل بنا](https://ardhaltaqwa.com/ar/contact/)
