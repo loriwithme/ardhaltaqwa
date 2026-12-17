@@ -783,3 +783,13 @@ h1, h2, h3, p, li, td, th { overflow-wrap: break-word; }
 @media(max-width:640px){[dir="rtl"] .sub-grid{grid-template-columns:1fr}[dir="rtl"] .hero h1{font-size:34px}}
 /* Compact short address in footer and contact cards */
 .footer-brand .address-short, .contact-card .address-short { font-size: 13.5px; line-height: 1.45; }
+/* Arabic homepage water-heater section: heading clearance + visible CTA (RTL only) */
+[dir="rtl"] section{scroll-margin-top:120px}
+[dir="rtl"] .seasons{padding-top:72px}
+[dir="rtl"] .seasons h2{line-height:1.55;padding-top:6px}
+[dir="rtl"] .water-heater-home .season-grid{grid-template-columns:repeat(3,1fr)}
+[dir="rtl"] .water-heater-home .wh-cta{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:30px}
+[dir="rtl"] .water-heater-home .wh-cta .btn{display:inline-flex;align-items:center;gap:8px}
+[dir="rtl"] .water-heater-home .wh-cta .wh-more{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+[dir="rtl"] .water-heater-home .wh-cta .wh-more:hover{color:#FFB27A}
+@media(max-width:900px){[dir="rtl"] .water-heater-home .season-grid{grid-template-columns:1fr}}
