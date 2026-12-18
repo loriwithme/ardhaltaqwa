@@ -43,3 +43,7 @@ Areas hub: https://ardhaltaqwa.com/areas/ (areas served across Dubai)
 - [تجهيز المكاتب](https://ardhaltaqwa.com/ar/office-fit-out-dubai/)
 - [من نحن](https://ardhaltaqwa.com/ar/about/)
 - [اتصل بنا](https://ardhaltaqwa.com/ar/contact/)
+- [المناطق بالعربية](https://ardhaltaqwa.com/ar/areas/): صفحات عربية لكل منطقة، بنمط https://ardhaltaqwa.com/ar/technical-services-[area]/
+- [المدونة بالعربية](https://ardhaltaqwa.com/ar/blog/)
+- [سياسة الخصوصية بالعربية](https://ardhaltaqwa.com/ar/privacy-policy/)
+- [الشروط بالعربية](https://ardhaltaqwa.com/ar/terms/)
