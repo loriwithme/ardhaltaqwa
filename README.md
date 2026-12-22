@@ -9,7 +9,7 @@ villa & building maintenance — 24/7 emergency).
   still to be set at the registrar.
 - Phone: +971 58 887 4398
 - Email: info@ardhaltaqwa.com
-- Address: Office No. 33, 3rd Floor, CBD Building, Sharaf DG, Dubai, UAE
+- Address: Office 33, Floor 3, CBD Building, Sharaf DG, Dubai
 
 ## Files
 
